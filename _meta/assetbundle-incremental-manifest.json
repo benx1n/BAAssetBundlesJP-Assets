@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-11-26T18:27:14.231676Z",
-  "runId": "gha-45869542001-1",
+  "updatedUtc": "2026-12-09T12:29:44.058731Z",
+  "runId": "gha-48294965694-1",
   "settings": {
     "platform": "android",
     "classes": [
@@ -13,12 +13,12 @@
     "entryPattern": ""
   },
   "downloadRoot": "D:\\a\\BAAssetBundlesJP\\BAAssetBundlesJP\\downloads\\jp\\android\\cache",
-  "zipCount": 198,
+  "zipCount": 207,
   "zips": {
     "FullPatch_000.zip": {
       "name": "FullPatch_000.zip",
       "size": 52655203,
-      "sha256": "177c6bb2acf49bf30b5dbc17c22b227bb064a612193470965b31f7ffd868fea8",
+      "sha256": "253e2faf477b7c9bea83f7bf0aa9ddf0804fd8a16d22c49ad8c59b0a35fcd40b",
       "outputs": [
         "assets/mx/3dobject/airi_original_icecream/Airi_Original_Icecream.png",
         "assets/mx/3dobject/airi_original_icecream/Airi_Original_Icecream_Sepc.png",
@@ -416,7 +416,7 @@
     "FullPatch_001.zip": {
       "name": "FullPatch_001.zip",
       "size": 52643737,
-      "sha256": "3b9b15e53130fee7011466943c9b8f5262a836d237aea5d07d87bff4db703407",
+      "sha256": "5c6f9afec3409e60dfb9c16449d43480d5b9bb8fcb760c5422a78f6eb367d766",
       "outputs": [
         "assets/mx/cafe/highlander/platform_01/my_highlander_01_platform_01_01.png",
         "assets/mx/cafe/highlander/platform_01/my_highlander_01_platform_01_02.png",
@@ -649,7 +649,7 @@
     "FullPatch_002.zip": {
       "name": "FullPatch_002.zip",
       "size": 52298273,
-      "sha256": "2f3c43e1c7172d909cce091aa116eb690575879e1d0306abcf9487c1af88b324",
+      "sha256": "b540c26fd4186349b62e59edb1dd3e1a583ddb395c387de310d4b4913c1e73ab",
       "outputs": [
         "assets/mx/cafe/misc/my_event077_table_01/FX_TEX_Smoke_RGB_Blur_16a.png",
         "assets/mx/cafe/misc/my_event077_table_01/my_event077_table_01.png",
@@ -802,7 +802,7 @@
     "FullPatch_003.zip": {
       "name": "FullPatch_003.zip",
       "size": 52603556,
-      "sha256": "67d1056ea9cda630a4030665ecf4dbd81d8f39bdf0277d5a987b276965e5c8f8",
+      "sha256": "28edc26a5fdad27ea45ab5daf949a0471b171b1d1cacbd2c2ad971346fdd33d4",
       "outputs": [
         "assets/mx/cafe/misc/my_event12_sportsdaywhiteboard/my_event12_sportsdaywhiteboard.png",
         "assets/mx/cafe/misc/my_event13_fireplace/my_event13_CH0195_Prop.png",
@@ -1015,7 +1015,7 @@
     "FullPatch_004.zip": {
       "name": "FullPatch_004.zip",
       "size": 52322747,
-      "sha256": "19df58411d61a601562a72040b5e83caf3bf5ccb180ba9e4d0f577b2d1007ba2",
+      "sha256": "a737aa2d2b4b0db7685670f484428a9dabe7c48bc9f86e5d69063564b0b0021c",
       "outputs": [
         "assets/mx/cafe/shanhaijing/table_03/my_shanhaijing_01_table_03.png",
         "assets/mx/cafe/shanhaijing/target_01/my_shanhaijing_01_target_01.png",
@@ -1246,8 +1246,8 @@
     },
     "FullPatch_005.zip": {
       "name": "FullPatch_005.zip",
-      "size": 49951221,
-      "sha256": "1a1f0925f496ce5518a97b29e2d0121756cf10403d1e4808a2d9a392853c6ced",
+      "size": 49994284,
+      "sha256": "fcccb6ab8798e8c63b878f2fd2913bce10d1c2d95e34e807daac8406e73d845e",
       "outputs": [
         "assets/mx/cafe/mxcommon/CaffeeBG.png",
         "assets/mx/cafe/mxcommon/my_cafe_bg.png",
@@ -1404,7 +1404,7 @@
     "FullPatch_006.zip": {
       "name": "FullPatch_006.zip",
       "size": 52161787,
-      "sha256": "be7f990a524ea54ded001a6a6a6abf360a78f8875903f2a25d63130d4b19e7f5",
+      "sha256": "077e3a952057a3937b54d57b50bb4e90d1c3047a98defdf025626e33e457da59",
       "outputs": [
         "assets/mx/characters/akari_original/Akari_Original_Body.png",
         "assets/mx/characters/akari_original/Akari_Original_Body_Mask.png",
@@ -1545,7 +1545,7 @@
     "FullPatch_007.zip": {
       "name": "FullPatch_007.zip",
       "size": 47900304,
-      "sha256": "41872f14215ea5f11382eab396bd8fc7b4fab27c0437e6cf2810a48a1bd44b21",
+      "sha256": "c6682b4f5bc84ba8df04e155e1f772bb4acc5eb128cb5b21450eb7a795a797d4",
       "outputs": [
         "assets/mx/characters/ch0058/CH0058_BeachPeroro.png",
         "assets/mx/characters/ch0058/CH0058_BeachTank.png",
@@ -1691,7 +1691,7 @@
     "FullPatch_008.zip": {
       "name": "FullPatch_008.zip",
       "size": 52013625,
-      "sha256": "d4768d715ce9668bee01c7d66f11adbcf0fd25837ec399e67ed0c078a71dc798",
+      "sha256": "d2fa0f2e7e34ba912e6ce904546009898601f2201a2452a47aa4e6e255f8fe08",
       "outputs": [
         "assets/mx/characters/ch0069_cutin/CH0069_Cutin_Body.png",
         "assets/mx/characters/ch0069_cutin/CH0069_Cutin_Body_Mask.png",
@@ -1818,7 +1818,7 @@
     "FullPatch_009.zip": {
       "name": "FullPatch_009.zip",
       "size": 52175118,
-      "sha256": "32dd3b87cc779db788b5fe7781833ba1cf6ced873b1e9507b26bb75c15f7e54d",
+      "sha256": "b6ade201b6c33e9fa9ce85540330a7a64a3df8c61340a546a3963d078a260771",
       "outputs": [
         "assets/mx/characters/ch0080/CH0080_Body.png",
         "assets/mx/characters/ch0080/CH0080_Body_Mask.png",
@@ -2002,7 +2002,7 @@
     "FullPatch_010.zip": {
       "name": "FullPatch_010.zip",
       "size": 51374358,
-      "sha256": "73044669f95713f8756e5fb02c6c833431d9787c7d67a960e2080dc851709624",
+      "sha256": "9983e19d114b84dfc8b897c5cf165b96d3f517992eb1320d3935b5534feda2f6",
       "outputs": [
         "assets/mx/characters/ch0092/CH0092_Alpha.png",
         "assets/mx/characters/ch0092/CH0092_Body.png",
@@ -2134,7 +2134,7 @@
     "FullPatch_011.zip": {
       "name": "FullPatch_011.zip",
       "size": 48084270,
-      "sha256": "1dff7cccb24cfd87a5a1245733894c3c9038bc6b1a652fa0035c8470f7d4d8bb",
+      "sha256": "864cd735be5fa5dc741d1fb5571a17134ff12bdc9132d7af090ff92d617c1fa0",
       "outputs": [
         "assets/mx/characters/ch0109/CH0109_Body.png",
         "assets/mx/characters/ch0109/CH0109_Body_Mask.png",
@@ -2284,7 +2284,7 @@
     "FullPatch_012.zip": {
       "name": "FullPatch_012.zip",
       "size": 48407090,
-      "sha256": "e0f9ac9927ee85f986460fb49de626b32c535750029fa3c3db16414b6f2b2ad6",
+      "sha256": "484c91301c8c36180e20dca7daedd39391fcd02f5517f84090a7d51c96d8ac5d",
       "outputs": [
         "assets/mx/characters/ch0135/CH0135_Body.png",
         "assets/mx/characters/ch0135/CH0135_Body_Mask.png",
@@ -2473,7 +2473,7 @@
     "FullPatch_013.zip": {
       "name": "FullPatch_013.zip",
       "size": 50034079,
-      "sha256": "62e87ec77159ffb385497d12dab4258372e745e6317e497a5be4a72af4042fb3",
+      "sha256": "2f14834b720cf2ecbb4d8d7434ccf98987763ae1331b4bd9f63ccb57c958ed3d",
       "outputs": [
         "assets/mx/characters/ch0152/CH0152_Body.png",
         "assets/mx/characters/ch0152/CH0152_Body_Mask.png",
@@ -2672,7 +2672,7 @@
     "FullPatch_014.zip": {
       "name": "FullPatch_014.zip",
       "size": 47164163,
-      "sha256": "f7104f79cded65549a667461900c232739950a1cb0db36a2a36877cdd4ab8157",
+      "sha256": "7d4a3e26eb8af0cad5472ccfdc527820d019fc4ea2f90328f9a624136f79739c",
       "outputs": [
         "assets/mx/characters/ch0163/CH0163_Body.png",
         "assets/mx/characters/ch0163/CH0163_Body_Mask.png",
@@ -2808,7 +2808,7 @@
     "FullPatch_015.zip": {
       "name": "FullPatch_015.zip",
       "size": 51550738,
-      "sha256": "4228c163ad6c80277cc9b956967dbc959b83a6d579a6e5dd4d2f8386be6a799a",
+      "sha256": "a53ae6b47725c76ffde4005b11b892f1173c18d15427cd49e2ffb461a18aae24",
       "outputs": [
         "assets/mx/characters/ch0172/CH0172_Body.png",
         "assets/mx/characters/ch0172/CH0172_Body_Mask.png",
@@ -2872,7 +2872,7 @@
     "FullPatch_016.zip": {
       "name": "FullPatch_016.zip",
       "size": 47824057,
-      "sha256": "be8b0eea20c82ea81d9d344c38ae0d7c80e25f1f548bba1988c5aa6d0c675688",
+      "sha256": "ef79a0a43991ec9943c2a837a65ff7c0596bea66d28cf526803e84cd36aad2a6",
       "outputs": [
         "assets/mx/characters/ch0175/CH0175_Body.png",
         "assets/mx/characters/ch0175/CH0175_Body_Mask.png",
@@ -3047,7 +3047,7 @@
     "FullPatch_017.zip": {
       "name": "FullPatch_017.zip",
       "size": 39799513,
-      "sha256": "d519f282da7c93cd50dd384824c3a00b81dc9ebf6240ba8928805841e85257c9",
+      "sha256": "da9edff2c0f96437fd30485235715022eaeb8db8434cad48f835322ce04d73e8",
       "outputs": [
         "assets/mx/characters/ch0182/CH0182_Body.png",
         "assets/mx/characters/ch0182/CH0182_Body_Mask.png",
@@ -3166,7 +3166,7 @@
     "FullPatch_018.zip": {
       "name": "FullPatch_018.zip",
       "size": 46807210,
-      "sha256": "78f0318eee710a3370eab6d8d89f1de7e4dbd4a80312b161eb416c8f49c485be",
+      "sha256": "b0c80d3647f0305135d1d6277623d3f5148370d4042705f97ec16fac7823f4e9",
       "outputs": [
         "assets/mx/characters/ch0187/CH0187_Body.png",
         "assets/mx/characters/ch0187/CH0187_Body_Mask.png",
@@ -3313,7 +3313,7 @@
     "FullPatch_019.zip": {
       "name": "FullPatch_019.zip",
       "size": 48374180,
-      "sha256": "d72c91bf7f07d398d361cd3dd520cc3e44c84ea0b8a5c28f074245173bf64f50",
+      "sha256": "27bbfa7f2c8722a80c2e75b3fed670a31cd5b4767a9f74b34ca0fde52466fc20",
       "outputs": [
         "assets/mx/characters/ch0192/CH0192_Bag.png",
         "assets/mx/characters/ch0192/CH0192_Bag_Mask.png",
@@ -3497,7 +3497,7 @@
     "FullPatch_020.zip": {
       "name": "FullPatch_020.zip",
       "size": 47823792,
-      "sha256": "426867145321d6704ed61a019f30eb450d994a0e81fd06f249e1f2f4770ff2da",
+      "sha256": "570c2d083109cae5454109dc0273659e26c6cca6bc821d9ef20a7802564a3fe9",
       "outputs": [
         "assets/mx/characters/ch0200/CH0200_Body.png",
         "assets/mx/characters/ch0200/CH0200_Body_Mask.png",
@@ -3670,7 +3670,7 @@
     "FullPatch_021.zip": {
       "name": "FullPatch_021.zip",
       "size": 50554407,
-      "sha256": "464c3d7a366c1d91726e49cdeecf15c514dfe57c90f07d08d2e3dfb779dd05af",
+      "sha256": "086e41c804ceacea9f6b070efc09f68de7d992230f3fcd95fcd1d4c9e3517ba8",
       "outputs": [
         "assets/mx/characters/ch0205/CH0205_Alpha.png",
         "assets/mx/characters/ch0205/CH0205_Body.png",
@@ -3843,7 +3843,7 @@
     "FullPatch_022.zip": {
       "name": "FullPatch_022.zip",
       "size": 42268723,
-      "sha256": "16e1f6ac5cfcf321ba881cf1cfd2afff256f114dd936f8445cdd56193f43b43a",
+      "sha256": "6dcae3b5221698b895d445acc20dddee28725afda5c621378ccea3eb89a402eb",
       "outputs": [
         "assets/mx/characters/ch0215/CH0215_Body.png",
         "assets/mx/characters/ch0215/CH0215_Body_Mask.png",
@@ -3997,7 +3997,7 @@
     "FullPatch_023.zip": {
       "name": "FullPatch_023.zip",
       "size": 50246679,
-      "sha256": "9d952526e342c73d03e33fc1269b62fad71b1b22464acdd6a1431c10db688d46",
+      "sha256": "bd3338a6055633873e312275311d6bb1ac6a4c856dc1efac661c4c6873b13309",
       "outputs": [
         "assets/mx/characters/ch0220/CH0220_Body.png",
         "assets/mx/characters/ch0220/CH0220_Body_Mask.png",
@@ -4103,7 +4103,7 @@
     "FullPatch_024.zip": {
       "name": "FullPatch_024.zip",
       "size": 48378283,
-      "sha256": "5234e4e861fdf48c21796c3fbb866f15988263735ed07ee62f375ca893a935cd",
+      "sha256": "c0587f227ccdbae4a654fb0ac8eab6afa8220eb68a0c1e873f5303c1c1ade723",
       "outputs": [
         "assets/mx/characters/ch0225/CH0225_Body.png",
         "assets/mx/characters/ch0225/CH0225_Body_Mask.png",
@@ -4233,7 +4233,7 @@
     "FullPatch_025.zip": {
       "name": "FullPatch_025.zip",
       "size": 52004167,
-      "sha256": "25b5c2c0d2aa2c6eb40f256f86f1553907cfd8da0a26f53ed43583d2ddbd3b1a",
+      "sha256": "590719b122a83252869d1499d765af13d3181a14de0a3a6304cf60e8caa35faa",
       "outputs": [
         "assets/mx/characters/ch0231/CH0231_Body.png",
         "assets/mx/characters/ch0231/CH0231_Body_Mask.png",
@@ -4351,7 +4351,7 @@
     "FullPatch_026.zip": {
       "name": "FullPatch_026.zip",
       "size": 48324659,
-      "sha256": "2d2773bd01b0871adfb956875fa1a92eb9577bf3191ab8c42acc80c1e6cb57e3",
+      "sha256": "29ff6729983fbec6d0a04d4cc4f8fa2874e648d376eb3f34f74b53fdf6ef12b1",
       "outputs": [
         "assets/mx/characters/ch0239/CH0239_Body.png",
         "assets/mx/characters/ch0239/CH0239_Body_Mask.png",
@@ -4491,7 +4491,7 @@
     "FullPatch_027.zip": {
       "name": "FullPatch_027.zip",
       "size": 52275820,
-      "sha256": "e2b857bdcb9241c5b1cfc0ceba14c9833168814c0189704e52ca9b07ddddefe1",
+      "sha256": "92f54b07a21c25312e3ccbb4d938640871db647eeffbbfca54df420b011da866",
       "outputs": [
         "assets/mx/characters/ch0247/CH0247_Alpha.png",
         "assets/mx/characters/ch0247/CH0247_Body.png",
@@ -4614,7 +4614,7 @@
     "FullPatch_028.zip": {
       "name": "FullPatch_028.zip",
       "size": 50689783,
-      "sha256": "40709955b3f8f0a32b8a552cbef6c262dbeaa5e30dd04b7f90bf0767e22cd94d",
+      "sha256": "dc9624a3ee73062238d38af505184a79eae9039de047c61f39feaf8c71dccdc3",
       "outputs": [
         "assets/mx/characters/ch0257/CH0257_Body.png",
         "assets/mx/characters/ch0257/CH0257_Body_Mask.png",
@@ -4777,7 +4777,7 @@
     "FullPatch_029.zip": {
       "name": "FullPatch_029.zip",
       "size": 50364913,
-      "sha256": "d3498fb0c774ac482858a46731f034eacdc90b1c9d955bd249e7960f00ef1626",
+      "sha256": "d653ba0e78132cb440fd34d30707ae90fefcd6792b2cf1e940547bf3379e8206",
       "outputs": [
         "assets/mx/characters/ch0262/CH0262_Body.png",
         "assets/mx/characters/ch0262/CH0262_Body_Mask.png",
@@ -4901,7 +4901,7 @@
     "FullPatch_030.zip": {
       "name": "FullPatch_030.zip",
       "size": 47695492,
-      "sha256": "e4872e6afff34b811464492677e6772fc9d1bc00caccc2b80fbaadb0250bbed0",
+      "sha256": "29e90e6887cad4e6b8daa7f88a64c6a086317f845218c56fc1f919bb1317e123",
       "outputs": [
         "assets/mx/characters/ch0268/CH0267_Prop02.png",
         "assets/mx/characters/ch0268/CH0267_Prop02_Mask.png",
@@ -5021,7 +5021,7 @@
     "FullPatch_031.zip": {
       "name": "FullPatch_031.zip",
       "size": 48662895,
-      "sha256": "a10358eb486197720f885706d1ca201cb89d60d583af7ae5049709173f09fba9",
+      "sha256": "337edc9dd7ed35094df5cd8d11734eb3eb6fd51dcc569805c6293c040f402747",
       "outputs": [
         "assets/mx/characters/ch0274/CH0274_Body.png",
         "assets/mx/characters/ch0274/CH0274_Body_Mask.png",
@@ -5124,7 +5124,7 @@
     "FullPatch_032.zip": {
       "name": "FullPatch_032.zip",
       "size": 48509661,
-      "sha256": "40f9f472b5a2ea1dd30d582b138b3723ee1de141459d0da677a24a3757552fdb",
+      "sha256": "f60580570f7824699fc3e92b51842ceb4186b93057eaa6604a24a9b6acae8e4d",
       "outputs": [
         "assets/mx/characters/ch0282/CH0282_Body.png",
         "assets/mx/characters/ch0282/CH0282_Body_Mask.png",
@@ -5239,7 +5239,7 @@
     "FullPatch_033.zip": {
       "name": "FullPatch_033.zip",
       "size": 52238360,
-      "sha256": "a8dac9300de9571179fa8f0430f92d509d6b21519cdbfc324f70875421ed4cb6",
+      "sha256": "db0ce3b97f41ef83f741d526806d7467645fda383cc3266a2086eb2fb59a1644",
       "outputs": [
         "assets/mx/characters/ch0291/CH0291_B_ody.png",
         "assets/mx/characters/ch0291/CH0291_B_ody_Mask.png",
@@ -5399,7 +5399,7 @@
     "FullPatch_034.zip": {
       "name": "FullPatch_034.zip",
       "size": 40597350,
-      "sha256": "1585dfa093948a0242745208096006d53ff16091182952e7b60a7ae4f3d11ab5",
+      "sha256": "8f6130a1c281fe35a7d80fcda98f5a7d29a790d84634baf2d9a2312332dba7d5",
       "outputs": [
         "assets/mx/characters/ch0297/CH0297_Body.png",
         "assets/mx/characters/ch0297/CH0297_Body_Mask.png",
@@ -5525,7 +5525,7 @@
     "FullPatch_035.zip": {
       "name": "FullPatch_035.zip",
       "size": 51237472,
-      "sha256": "7bf7afe5d372bf029be855ab3c99c4df45e078107a59f2fce81b1e918eadbe8c",
+      "sha256": "f093e94ba94fd6c73644d9406bc394b0446bc193a0c94d8e3cc5d4cb6f95e10f",
       "outputs": [
         "assets/mx/characters/ch0304/CH0304_Body.png",
         "assets/mx/characters/ch0304/CH0304_Body_Mask.png",
@@ -5641,7 +5641,7 @@
     "FullPatch_036.zip": {
       "name": "FullPatch_036.zip",
       "size": 44786032,
-      "sha256": "89bc2ced9bbfe7f415973a042c1e84de7580330acd05a89c7690af7b56ab9386",
+      "sha256": "fc6a9046957d8147ecefc8424f8c4baac17479481ca8096f6a94ec3a2e6e0808",
       "outputs": [
         "assets/mx/characters/ch0309/CH0309_Body.png",
         "assets/mx/characters/ch0309/CH0309_Body_Mask.png",
@@ -5750,7 +5750,7 @@
     "FullPatch_037.zip": {
       "name": "FullPatch_037.zip",
       "size": 51340351,
-      "sha256": "7f800a80fbff4f5f3bf90834bfe0646f2ffb919e674888c0522dd33ec8fd0344",
+      "sha256": "9a6679154476b6f73c3e6670dd5d1f553cb0e60c590c070a6c2eaf7f56184503",
       "outputs": [
         "assets/mx/characters/ch0320/CH0320_Body.png",
         "assets/mx/characters/ch0320/CH0320_Body_Mask.png",
@@ -5869,7 +5869,7 @@
     "FullPatch_038.zip": {
       "name": "FullPatch_038.zip",
       "size": 51939920,
-      "sha256": "586bbbae4bf874f08f0f786efcce74e1a4e4623337cc5ade20ed0d75ae52f1b6",
+      "sha256": "bae562f464adf37c443e16facb43784593ade635c72ef80d0560863176bb5277",
       "outputs": [
         "assets/mx/spinecharacters/ch0345_spr/CH0345_spr.png",
         "assets/mx/spinecharacters/ch0346_spr/CH0346_spr.png",
@@ -5994,7 +5994,7 @@
     "FullPatch_039.zip": {
       "name": "FullPatch_039.zip",
       "size": 51579224,
-      "sha256": "41649c453aaee9db139d3dd94697d2e3d33c528c72ec4ad7185e6a4b43726ec0",
+      "sha256": "2a4ba0e0178aaaf048db37044703aac4f64830d3c0afd799a8360e6c5c35f1a8",
       "outputs": [
         "assets/mx/characters/ch0333_scenario/CH0333_Body.png",
         "assets/mx/characters/ch0333_scenario/CH0333_Body_Mask.png",
@@ -6193,13 +6193,13 @@
     "FullPatch_040.zip": {
       "name": "FullPatch_040.zip",
       "size": 52132241,
-      "sha256": "cbc9b720db748787a9013e773bfde35cc54efb0f8f1bdc22ae058e93d578c040",
+      "sha256": "6cb734a5a0e8ca0d3c882227ec60ae8637acd40531d70fbb90f64decf6c0b4b0",
       "outputs": []
     },
     "FullPatch_041.zip": {
       "name": "FullPatch_041.zip",
       "size": 44392919,
-      "sha256": "67c92bf0efcde7b98da07f6e2ae6f8f6746e6c435c15840fdf3a128d128a3b8d",
+      "sha256": "2c3649898e9ac4a1138bbf797077bc634397d8838322e56403639bc6eb012e3f",
       "outputs": [
         "assets/mx/characters/ch0344/CH0344_Body.png",
         "assets/mx/characters/ch0344/CH0344_Body_Mask.png",
@@ -6281,7 +6281,7 @@
     "FullPatch_042.zip": {
       "name": "FullPatch_042.zip",
       "size": 46674257,
-      "sha256": "ba3feaf01ba4b6d2ce28a9d90c20f49621a249e19489118fc7fc583093de3113",
+      "sha256": "ba4d473bb9c8bfb28e3e54896d0783a4ea738348e689d2b23d25097f5222c1bc",
       "outputs": [
         "assets/mx/characters/ch0347/CH0347_Alpha.png",
         "assets/mx/characters/ch0347/CH0347_Body.png",
@@ -6390,7 +6390,7 @@
     "FullPatch_043.zip": {
       "name": "FullPatch_043.zip",
       "size": 47889720,
-      "sha256": "80b328b39894dcaa86261107a601c88f2412d5e8fa1eebedaec332ca30dd638d",
+      "sha256": "8b0aa7bf3d04b6ae9c6d4e8a7e90ad21abf66c1676c05e7e0524e0ca2769a144",
       "outputs": [
         "assets/mx/characters/ch0356/CH0356_Body.png",
         "assets/mx/characters/ch0356/CH0356_Body_Mask.png",
@@ -6479,7 +6479,7 @@
     "FullPatch_044.zip": {
       "name": "FullPatch_044.zip",
       "size": 49612529,
-      "sha256": "d2ef9c3fa15dc57de2508f56cc3ad4df21715357209ddecd74a2c177bcaf5706",
+      "sha256": "6f7a70a7d7e360339c7d1af800f2c91337ef14b1340a770dc321facd451c9bd6",
       "outputs": [
         "assets/mx/characters/ch0380/CH0380_Body.png",
         "assets/mx/characters/ch0380/CH0380_Body_Mask.png",
@@ -6648,7 +6648,7 @@
     "FullPatch_045.zip": {
       "name": "FullPatch_045.zip",
       "size": 50663488,
-      "sha256": "4b96aa4de350ffca79700f75c51e6841038ebec2c4013c76602b82aa8b2fa313",
+      "sha256": "6dce039458bf86384856c09892580f7de92cf7846c5e811449ea71980d6ea103",
       "outputs": [
         "assets/mx/characters/eimi_original/Eimi_Original_Body.png",
         "assets/mx/characters/eimi_original/Eimi_Original_Body_Mask.png",
@@ -6800,7 +6800,7 @@
     "FullPatch_046.zip": {
       "name": "FullPatch_046.zip",
       "size": 48466765,
-      "sha256": "39044d69b8b95af31341e0038b9073476025bde5ed9e4420df1a4e88de9bb58d",
+      "sha256": "ebb2ec8032fd94227e673a5230c9788d8af85fe47f7a5e33cd101bbd9423cf1d",
       "outputs": [
         "assets/mx/characters/hiyori_original/FX_TEX_Hiyori_BG_01.png",
         "assets/mx/characters/hiyori_original/FX_TEX_Hiyori_BackLight_01.png",
@@ -6910,7 +6910,7 @@
     "FullPatch_047.zip": {
       "name": "FullPatch_047.zip",
       "size": 51718444,
-      "sha256": "d75e9b65fcc03fe8203e103284af83b9cfba2fd2c912c439fdcffd3370993da8",
+      "sha256": "714d9c7ecac156fcd1fb573e151ec34cfcd20f26d33319c49a8b7abdf94c44a6",
       "outputs": [
         "assets/mx/characters/izumi_original/Izumi_Original_Body.png",
         "assets/mx/characters/izumi_original/Izumi_Original_Body_Mask.png",
@@ -7029,7 +7029,7 @@
     "FullPatch_048.zip": {
       "name": "FullPatch_048.zip",
       "size": 49706004,
-      "sha256": "77f0a9fbb95d25dfe00238ff1dc28ee425920a670177ed271a532d4856e592ee",
+      "sha256": "6c4f464b57e8bb593dff2fe9b8faf5ffd2bcd1637a57328ac1ffdd48e381107d",
       "outputs": [
         "assets/mx/characters/kirara_original/FX_TEX_Dissolve_Step_Square_01.png",
         "assets/mx/characters/kirara_original/FX_TEX_Flare_49.png",
@@ -7194,8 +7194,8 @@
     },
     "FullPatch_049.zip": {
       "name": "FullPatch_049.zip",
-      "size": 52270731,
-      "sha256": "0a8681dfd3c28734c53bdb1500e807550fe78c7088a0826f2e9697c7960c78d5",
+      "size": 51090621,
+      "sha256": "3cb201f7c0f5fcc6d14498b71a0d6e8d28781705db12e848365ff1642455ed9b",
       "outputs": [
         "assets/mx/characters/mimori_original/Mimori_Original_Body.png",
         "assets/mx/characters/mimori_original/Mimori_Original_Body_Mask.png",
@@ -7353,7 +7353,7 @@
     "FullPatch_050.zip": {
       "name": "FullPatch_050.zip",
       "size": 51749024,
-      "sha256": "dbaf8304147221bc7303152ee61cc7002f34fb7195f9d181e08153d56b2d0b52",
+      "sha256": "3d5dd54ba093ccce89d1b433910eeea60ea5c09786ecd30a46b6a56224e2c09a",
       "outputs": [
         "assets/mx/characters/nagisa_original/FX_TEX_Coffee_line.png",
         "assets/mx/characters/nagisa_original/FX_TEX_Glow_Circle_01.png",
@@ -7518,7 +7518,7 @@
     "FullPatch_051.zip": {
       "name": "FullPatch_051.zip",
       "size": 51511941,
-      "sha256": "d7971e0622260f90e85f3930e6909de32f4603358a3bed4b1165dfcef57d957b",
+      "sha256": "58af82951d1869e4ecc7095d83dfc3ea7065115935edd27e6c78684d3dad8e54",
       "outputs": [
         "assets/mx/characters/saya_casual/Saya_Casual_Body.png",
         "assets/mx/characters/saya_casual/Saya_Casual_Body_Mask.png",
@@ -7654,7 +7654,7 @@
     "FullPatch_052.zip": {
       "name": "FullPatch_052.zip",
       "size": 47056814,
-      "sha256": "da95c9567a4c9fb8272f482a19f3bc696f3d2f50953ef33e371a69191941fe67",
+      "sha256": "060064cb94d175896866497a4814b690fb0c061c3aef7fbb09ab91df420dcf33",
       "outputs": [
         "assets/mx/characters/sumire_original/Sumire_Original_Body.png",
         "assets/mx/characters/sumire_original/Sumire_Original_Body_Mask.png",
@@ -7749,7 +7749,7 @@
     "FullPatch_053.zip": {
       "name": "FullPatch_053.zip",
       "size": 45962347,
-      "sha256": "ea9bf682483723d638fd93392f5c97472c300b5db5a6348f0f9662ce0c941ee8",
+      "sha256": "b423267c8d372242bc56298cc06060eb6a564081a1e6be6fbac555b0161289d2",
       "outputs": [
         "assets/mx/characters/mxcommon/Cha_Matcap_Cartoon_01.png",
         "assets/mx/characters/mxcommon/Character_Mouth_2.png",
@@ -8984,7 +8984,7 @@
     "FullPatch_054.zip": {
       "name": "FullPatch_054.zip",
       "size": 26377959,
-      "sha256": "e402e933d45041bec9c8349320e983e8a734c6cd6cb98c9f92ccbc83183c24b0",
+      "sha256": "5e2d493e94a93ca7c34d313c13e0883df3c4e05bf193bfd79b40b2f78fd7ad55",
       "outputs": [
         "assets/mx/field/characters/CH0070_Body.png",
         "assets/mx/field/characters/CH0070_Body_Mask.png",
@@ -9082,7 +9082,7 @@
     "FullPatch_055.zip": {
       "name": "FullPatch_055.zip",
       "size": 50329942,
-      "sha256": "3ddc23fe0ae5abaf9e20e818499a3a8e3deaa471672dd560ae6950caf210993a",
+      "sha256": "4954914914794306e551309073dec30507643ef0ccb80d93b751a0f38a8dce2f",
       "outputs": [
         "uis/00_images/adaptation/Adaptation_Bg_1.png",
         "uis/00_images/adaptation/Adaptation_Bg_2.png",
@@ -9181,7 +9181,7 @@
     "FullPatch_056.zip": {
       "name": "FullPatch_056.zip",
       "size": 43497129,
-      "sha256": "099855bc34c17d5d7fd8549363ab3b9670ab40b4cd8e4f7c4672bb936dca8b47",
+      "sha256": "678a67316db8d41e12d70eb5faa6de5b648564b6b565886567272d1a18ffbfec",
       "outputs": [
         "assets/mx/field/scenes/FX_TEX_Display_01.png",
         "assets/mx/field/scenes/FX_TEX_Display_break_01.png",
@@ -9363,7 +9363,7 @@
     "FullPatch_057.zip": {
       "name": "FullPatch_057.zip",
       "size": 52268769,
-      "sha256": "eebf27c96b1f38fede87f9730d65041f1dae8452953f815308ce1051649860c6",
+      "sha256": "84691b056ef64bc3e49ea80224c4f45ff9f819129b16796c639655cabef67787",
       "outputs": [
         "assets/mx/hexamaps/conquest/Conquest_Tile.png",
         "assets/mx/hexamaps/conquest/Conquest_Tile_02.png",
@@ -9486,7 +9486,7 @@
     "FullPatch_058.zip": {
       "name": "FullPatch_058.zip",
       "size": 40296158,
-      "sha256": "bb753d924160b2aa6eb658a03d48ff8332b17e51bdeb52d98848245e27a77d15",
+      "sha256": "e36a2506669b60974e76968eea061d78ae9e2e4e5497f6f4139d4e26acd7faf3",
       "outputs": [
         "assets/mx/minigame/dicerace/DiceRace_Back_818.png",
         "assets/mx/minigame/dicerace/DiceRace_Dice_818.png",
@@ -9613,7 +9613,7 @@
     "FullPatch_059.zip": {
       "name": "FullPatch_059.zip",
       "size": 49889606,
-      "sha256": "2ab59b9a741c5ecf56a2f9ef9fbc041541eb403a75cd21cf0b11af36e1aec153",
+      "sha256": "af7288f497ada1c7179012d3af85035300314990e497dd7f0921bee64680c94a",
       "outputs": [
         "assets/mx/minigame/tankracing/FX_TEX_Racing_Check_Pattern_01.png",
         "assets/mx/minigame/tankracing/FX_TEX_Racing_Cutin_Pattern_01.png",
@@ -9664,7 +9664,7 @@
     "FullPatch_060.zip": {
       "name": "FullPatch_060.zip",
       "size": 48671762,
-      "sha256": "f565f549b4f7a62673359ead96760ad88ef8c090afae28d1d148c9d6c4bb31b2",
+      "sha256": "aa94f371db686c840ec043bf59cbda36e0cf52f545324f7d7be14a13f24ec950",
       "outputs": [
         "assets/mx/npcs/armoredcar_wakamo_mg/ArmoredCar_Wakamo_MG.png",
         "assets/mx/npcs/armoredcar_wakamo_mg/ArmoredCar_Wakamo_MG_mask.png",
@@ -9736,7 +9736,7 @@
     "FullPatch_061.zip": {
       "name": "FullPatch_061.zip",
       "size": 49188566,
-      "sha256": "10c2285c8db020dba292a353aba08b983b314a504abe32438f534ab24e2bf04f",
+      "sha256": "3d3f51f1137122a510a00c25455d768228e9316232fc2bc8745b80e0a93af74e",
       "outputs": [
         "assets/mx/npcs/binah_original/Binah_Halo.png",
         "assets/mx/npcs/binah_original/Binah_Original.png",
@@ -9895,7 +9895,7 @@
     "FullPatch_062.zip": {
       "name": "FullPatch_062.zip",
       "size": 50840195,
-      "sha256": "ecaf5c6ecf938495254c637886dc49e4c8d1a28861be7f28d4d876f692372fb4",
+      "sha256": "6016167d9592b3129f7b22c51513505a6a0e0ade6e361372b0b116339065ce1d",
       "outputs": [
         "assets/mx/npcs/ch0338_enemy/FX_TEX_CH0338_Halluci_01.png",
         "assets/mx/npcs/ch0338_enemy/FX_TEX_CH0338_Halluci_02.png",
@@ -9998,7 +9998,7 @@
     "FullPatch_063.zip": {
       "name": "FullPatch_063.zip",
       "size": 52034454,
-      "sha256": "a5ef28f350aee5c3cd16554d24d5521f2a9504cd0b5b8a0b7cfd31efc9b7b23f",
+      "sha256": "a95e60d267c0b2d1c7a3f6d5ddc55cfae287ff33054a65739f5a3323aa3489d8",
       "outputs": [
         "assets/mx/npcs/en0002/EN0002_Body.png",
         "assets/mx/npcs/en0002/EN0002_Body_Mask.png",
@@ -10139,7 +10139,7 @@
     "FullPatch_064.zip": {
       "name": "FullPatch_064.zip",
       "size": 51083780,
-      "sha256": "46551a20232b3f96ba5e017898b62e82614522716daa198de5cd4ffeb842f882",
+      "sha256": "61d6e9627a34318eb72174be4a2860c871c0962b27f76ca13f0a2ccd9dc8dd06",
       "outputs": [
         "assets/mx/npcs/en0006_original/EN0006.png",
         "assets/mx/npcs/en0006_original/EN0006_Mask.png",
@@ -10330,7 +10330,7 @@
     "FullPatch_065.zip": {
       "name": "FullPatch_065.zip",
       "size": 52026740,
-      "sha256": "97622ae81cedd3c6177efc0886f9849809f0fd338ac14bb36426280750bbc7df",
+      "sha256": "2a205a1af38b0b072d9f9a611c6996ce5b807623e83ec8f4d62cc5f585fb801d",
       "outputs": [
         "assets/mx/npcs/en0009_object_a/EN0009_Object_A.png",
         "assets/mx/npcs/en0009_object_a/EN0009_Object_A_Mask.png",
@@ -10480,7 +10480,7 @@
     "FullPatch_066.zip": {
       "name": "FullPatch_066.zip",
       "size": 52013460,
-      "sha256": "c805cff74da0dec21c252c6b55843514e822266134f3d7854ff5b835e0f1fe34",
+      "sha256": "decc8f2747c70e23816d3e6127761517bab271c49db0280d5c48c250b5bead52",
       "outputs": [
         "assets/mx/npcs/en0012_cutin/Cinematic_R88_NPC0001.png",
         "assets/mx/npcs/en0012_cutin/Cinematic_R88_NPC0001_Mask.png",
@@ -10541,7 +10541,7 @@
     "FullPatch_067.zip": {
       "name": "FullPatch_067.zip",
       "size": 49043913,
-      "sha256": "10149361806d25a4a616b8eb2811aa1f407d5271667d5960258f2f47ded7a596",
+      "sha256": "26c1b474d53221745e3b5af5f1966f4d55de08b5e2e18f6afe327750f098bc08",
       "outputs": [
         "assets/mx/npcs/en0015_original/EN0015_Original_Body.png",
         "assets/mx/npcs/en0015_original/EN0015_Original_Body_Mask.png",
@@ -10627,7 +10627,7 @@
     "FullPatch_068.zip": {
       "name": "FullPatch_068.zip",
       "size": 51755024,
-      "sha256": "b57b7b467cf1f2991b5caad3a872422af0c560de464ec7344ba2703869fa84c8",
+      "sha256": "43fb42ed415e37f31c559524de5ca34ade74d84b8e513e2cda3bc9b86a5ec22a",
       "outputs": [
         "assets/mx/npcs/en0022_original_01/EN0022_Object_02.png",
         "assets/mx/npcs/en0022_original_01/EN0022_Object_02_Mask.png",
@@ -10691,7 +10691,7 @@
     "FullPatch_069.zip": {
       "name": "FullPatch_069.zip",
       "size": 51766649,
-      "sha256": "5729fc4670712e6549ea3328a53a583275446b10fdfdf507e389d6530a4bcc71",
+      "sha256": "b601552adf1f851a1463f25d4067f18c20455e7708c9681acb9b8687c00f4a63",
       "outputs": [
         "assets/mx/npcs/en0023_core/EN0023_Core.png",
         "assets/mx/npcs/en0023_core/EN0023_Core_Core_ProjFlipBook.png",
@@ -10771,7 +10771,7 @@
     "FullPatch_070.zip": {
       "name": "FullPatch_070.zip",
       "size": 51661761,
-      "sha256": "6a38bb40d3f5373ce48c9aecdf4b228594ee44be5762f53d634d6dc924d420b8",
+      "sha256": "e7c0ab92d2ecdb29b7a8e89aa6e237d5831f6cb17a3550e8f8485fe92274ce8c",
       "outputs": [
         "assets/mx/npcs/ghosttales_katashiro/FX_TEX_Crack_Step_01.png",
         "assets/mx/npcs/ghosttales_katashiro/FX_TEX_Fire_Lobby_03.png",
@@ -10913,7 +10913,7 @@
     "FullPatch_071.zip": {
       "name": "FullPatch_071.zip",
       "size": 46812061,
-      "sha256": "6d8aa56995c66d901824c5dde7d09169ddec6a76655495e0a3182f3c06220d87",
+      "sha256": "9945bedba624db31dcac096151221ce9e474040d81ac43228de127fb699d15d8",
       "outputs": [
         "assets/mx/npcs/hod_colour/FX_TEX_Chain_Scroll_01.png",
         "assets/mx/npcs/hod_colour/FX_TEX_Gra_04.png",
@@ -11045,7 +11045,7 @@
     "FullPatch_072.zip": {
       "name": "FullPatch_072.zip",
       "size": 52106143,
-      "sha256": "1b249651c0892d1939bdd0f4541aa19b8c27b0ddc07a3a364d118f30885317ae",
+      "sha256": "9ab854818406f1426b5c49877ede2c5b910bddfa4758f1aae718e8eb300736af",
       "outputs": [
         "assets/mx/npcs/kaito_trinity_hg/FX_TEX_Bulletline_02_Clamp.png",
         "assets/mx/npcs/kaito_trinity_hg/FX_TEX_Gra_W_01.png",
@@ -11116,7 +11116,7 @@
     "FullPatch_073.zip": {
       "name": "FullPatch_073.zip",
       "size": 52159958,
-      "sha256": "137e5a8752ed6b788fa11f5e7eb6fe939be9e1ad9163c7d2e7736110e0eec83c",
+      "sha256": "816a1035b0bc52f2f69d48257dcda2eae6584842a1545ef0e7bd2dddf508a1f7",
       "outputs": [
         "assets/mx/npcs/lighttank_helmet_vulcan/LightTank_Helmet_Vulcan_01.png",
         "assets/mx/npcs/lighttank_helmet_vulcan/LightTank_Helmet_Vulcan_01_01.png",
@@ -11227,7 +11227,7 @@
     "FullPatch_074.zip": {
       "name": "FullPatch_074.zip",
       "size": 51858555,
-      "sha256": "6baf9ff03a6e160cdc8fbfe2e937bae3b060c26d6e20e90ebb77fcf00893c1b9",
+      "sha256": "888be4c69c72400d2b5d8664d95007483f961690ec6a8abb4553a3e26b54e5e1",
       "outputs": [
         "assets/mx/npcs/perorozilla_colour/Perorozilla_Colour.png",
         "assets/mx/npcs/perorozilla_colour/Perorozilla_Colour_Mask.png",
@@ -11324,7 +11324,7 @@
     "FullPatch_075.zip": {
       "name": "FullPatch_075.zip",
       "size": 49923809,
-      "sha256": "02b3639c3295ed0cd0ecb6a67f6c061eb152de1c710c34d65fc27ae3ad282680",
+      "sha256": "4613bd5eca13bbc1f44e3390f9fe5a7fd6eb142a77446ef61bce6a92cc973e56",
       "outputs": [
         "assets/mx/npcs/schoolgirl02_sukeban_sr/SchoolGirl02_Sukeban_SR.png",
         "assets/mx/npcs/schoolgirl02_sukeban_sr/SchoolGirl02_Sukeban_SR_Mask.png",
@@ -11377,7 +11377,7 @@
     "FullPatch_076.zip": {
       "name": "FullPatch_076.zip",
       "size": 52316334,
-      "sha256": "952d0399d3ac33e83c47c9c349d0a9927ac856669e9c1838184d7cde30f5cc8d",
+      "sha256": "490623a4ddb03d358b78b80486fb22f4165136d402aa382a107179f93487499e",
       "outputs": [
         "assets/mx/npcs/soldier_yoheki_ar/Soldier_Yoheki.png",
         "assets/mx/npcs/soldier_yoheki_ar/Soldier_Yoheki_Mask.png",
@@ -11447,7 +11447,7 @@
     "FullPatch_077.zip": {
       "name": "FullPatch_077.zip",
       "size": 38327325,
-      "sha256": "0d9ead9f8f4f644ed10c0626bf2bd20e4b9e59fcad5410bc945f0f65d1ee8faf",
+      "sha256": "3ef1ab952833be5c9fa8d4ac6b76d7593e71f438bac6e68aad9dee1fef9bd9ac",
       "outputs": [
         "assets/mx/npcs/terror_usagibot_slumpia_ar/Terror_Usagibot_Slumpia_AR.png",
         "assets/mx/npcs/terror_usagibot_slumpia_ar/Terror_Usagibot_Slumpia_AR_Mask.png",
@@ -11505,7 +11505,7 @@
     "FullPatch_078.zip": {
       "name": "FullPatch_078.zip",
       "size": 25015661,
-      "sha256": "ca26a91f313aec0382adc354fb092283236bc204b41c042d4e545e50709acc4a",
+      "sha256": "e362d0efdfebe5bd8842e4afb606cd5df362121d6aaae5d2d956c5e5fed3ef75",
       "outputs": [
         "assets/mx/npcs/twinsturret_highlander_mg/FX_TEX_Smoke_RGB_Blur_14.png",
         "assets/mx/npcs/twinsturret_highlander_mg/FX_TEX_Speed_Line_06a.png",
@@ -11525,7 +11525,7 @@
     "FullPatch_079.zip": {
       "name": "FullPatch_079.zip",
       "size": 52320471,
-      "sha256": "8a6a8d240185184b1633776e6a5fc7b30bbfcdadeb90b2ba1b408b8a94258516",
+      "sha256": "be4f0908b05908884d743e521de56bd3e867454c288a8638dce8e5547d88d10d",
       "outputs": [
         "assets/mx/npcs/wakamo_hovercraft_original/FX_TEX_Bulletline_01.png",
         "assets/mx/npcs/wakamo_hovercraft_original/FX_TEX_Gra_L_01.png",
@@ -11573,7 +11573,7 @@
     "FullPatch_080.zip": {
       "name": "FullPatch_080.zip",
       "size": 52633351,
-      "sha256": "8eebce4525b760decb3d390fe1174d0bfe658b1894b0fa7255345e773d179328",
+      "sha256": "d6856c1afee18d1558ee4b53404a0a0263ed327a893d5a600fb12ac511d44cc0",
       "outputs": [
         "assets/mx/npcs/mxcommon/FX_TEX_Tri_Glitch_01.png",
         "assets/mx/npcs/mxcommon/TheColor_Pattern_A.png",
@@ -11744,7 +11744,7 @@
     "FullPatch_081.zip": {
       "name": "FullPatch_081.zip",
       "size": 52703349,
-      "sha256": "43ac877ba734dc1fffdf17b339e701f766e0f3b5f402143a1b38ce87307a4d00",
+      "sha256": "6476ca8093efcefa396de57a97aebe6096ef922c1833fb678f72377847b760b4",
       "outputs": [
         "assets/mx/obstacles/gehennaslum_box_01_jump/Gehennaslum_box_01_jump.png",
         "assets/mx/obstacles/gehennaslum_box_02/FX_TEX_Dirt_10a.png",
@@ -11931,7 +11931,7 @@
     "FullPatch_082.zip": {
       "name": "FullPatch_082.zip",
       "size": 46466128,
-      "sha256": "3d31c2b53153a01082a2baa48260ee24242bac6f5311ea891f25582ea7a99c2f",
+      "sha256": "c1907c84a3421c3da860423138be49f31acd3c286b7926f14e671b76837a7ffe",
       "outputs": [
         "assets/mx/obstacles/sweeperfactory_bigbox_01/Sweeper_BigBox_01.png",
         "assets/mx/obstacles/sweeperfactory_box_01/Sweeper_Box_01.png",
@@ -12039,7 +12039,7 @@
     "FullPatch_083.zip": {
       "name": "FullPatch_083.zip",
       "size": 51828368,
-      "sha256": "cd57813c0e5c35468e3a5a39e52aed867ec33c380a978721d682d2b9bc294ee9",
+      "sha256": "f59ad98fbad1b83e1107efa17e892265224a01004ea5306c59014a350cc1d354",
       "outputs": [
         "assets/mx/prodresources/sccutscene_52000_03/FX_TEX_BG_01.png",
         "assets/mx/prodresources/sccutscene_52000_03/FX_TEX_BG_01_001.png",
@@ -12177,7 +12177,7 @@
     "FullPatch_084.zip": {
       "name": "FullPatch_084.zip",
       "size": 51109806,
-      "sha256": "03bf0f858abe982cc6f033cd3b0dbd33901a0116ddf339ce0d1615ce4e6924ef",
+      "sha256": "9aed7e007a5f1bd01a0d743a696d62cd92463cec803dc674168ee16ec5e83b18",
       "outputs": [
         "assets/mx/scenes/battle/52302/Lightmap-0_comp_light.png",
         "assets/mx/scenes/battle/52302/Lightmap-0_comp_light_001.png",
@@ -12310,7 +12310,7 @@
     "FullPatch_085.zip": {
       "name": "FullPatch_085.zip",
       "size": 49973029,
-      "sha256": "0fe84aefe17506a9fcebf14f5c60616365921b7ff54b868dd766b38aa7c25dac",
+      "sha256": "093c1a3cc36b67e7eebab66a104ae37e661143dc6c7f8e42993f26bd1c5b0598",
       "outputs": [
         "assets/mx/scenes/battle/destroyedhyakkiyakomatsuri/FX_TEX_Fire_01.png",
         "assets/mx/scenes/battle/destroyedhyakkiyakomatsuri/FX_TEX_Mask_01.png",
@@ -12457,7 +12457,7 @@
     "FullPatch_086.zip": {
       "name": "FullPatch_086.zip",
       "size": 51463757,
-      "sha256": "dded8acbd32988b99489bf48f8b362dbceac22addd0ab9696153d6ced3b2db6e",
+      "sha256": "7662a23dfdb128e88d7f4009eda2ea8f05da05534d6370b23742326b82b672d8",
       "outputs": [
         "assets/mx/scenes/battle/highway/Lightmap-0_comp_light.png",
         "assets/mx/scenes/battle/highway/Lightmap-0_comp_light_001.png",
@@ -12582,7 +12582,7 @@
     "FullPatch_087.zip": {
       "name": "FullPatch_087.zip",
       "size": 52317872,
-      "sha256": "8f2b60ea9d9f32ffb03173e3270b71576165fe8d00b29454bd98ee39c3e4e9e1",
+      "sha256": "ab5c385544a6ae44dcf442352bedb7635d43074a942cc1e82088ace0ce01c3bd",
       "outputs": [
         "assets/mx/scenes/battle/milleniumunderground/Lightmap-0_comp_light.png",
         "assets/mx/scenes/battle/milleniumunderground/Lightmap-1_comp_light.png",
@@ -12692,7 +12692,7 @@
     "FullPatch_088.zip": {
       "name": "FullPatch_088.zip",
       "size": 49992786,
-      "sha256": "fe215afcf05ba3b0391c65c43dbecf50ec0739a4e30b3dc0fe3cfe9c9522330a",
+      "sha256": "20d8e7ba8618bd4c0a2a1bbab1ddeb372312e93ba5dbbfc76e565096ff2d0d28",
       "outputs": [
         "assets/mx/scenes/battle/riverside_e/Lightmap-0_comp_light.png",
         "assets/mx/scenes/battle/riverside_e/Lightmap-1_comp_light.png",
@@ -12817,7 +12817,7 @@
     "FullPatch_089.zip": {
       "name": "FullPatch_089.zip",
       "size": 52229159,
-      "sha256": "85e73237fce4845a98d0c88ec7df3b30d45eef851331da5b18ec56a502e38203",
+      "sha256": "89c6a156f81c32fd6ca224758d42be9543664b24871a488823f20db376e75b49",
       "outputs": [
         "assets/mx/scenes/battle/trinitychurch/FX_TEX_Opal_01.png",
         "assets/mx/scenes/battle/trinitychurch/Lightmap-0_comp_light.png",
@@ -12992,7 +12992,7 @@
     "FullPatch_090.zip": {
       "name": "FullPatch_090.zip",
       "size": 50983290,
-      "sha256": "ba3277e4b0bcf16444e9b63a493a76c6fad164268363981d5da785199017da40",
+      "sha256": "a06d0a9f03c771164ebcfcf4224fff1f0c233075f8d3e7b06f9933b877a66136",
       "outputs": [
         "assets/mx/scenes/raid/en0015/Lightmap-0_comp_light.png",
         "assets/mx/scenes/raid/en0015/Lightmap-1_comp_light.png",
@@ -13103,7 +13103,7 @@
     "FullPatch_091.zip": {
       "name": "FullPatch_091.zip",
       "size": 52389314,
-      "sha256": "4579a6f40672d57e7966b356c4de9f7ab57d159eaba4c22085ce1eea56c5dd4c",
+      "sha256": "adbf76d8c3f3d44d7b5feeb4ff969ab80be4f73cd3553ab27a58f513376cef79",
       "outputs": [
         "assets/mx/scenes/raid/netzach_s/FX_TEX_Arrow_02.png",
         "assets/mx/scenes/raid/netzach_s/FX_TEX_GRA_01c.png",
@@ -13234,7 +13234,7 @@
     "FullPatch_092.zip": {
       "name": "FullPatch_092.zip",
       "size": 52335257,
-      "sha256": "96a09ef905dc91662c81da112f95604ab1b05f910427f773db94e0fdaedbf303",
+      "sha256": "980a15a2ed7fd9aa91058e3e04fb64c5e6a271593193fffb49ae1a7edf34cca4",
       "outputs": [
         "assets/mx/scenes/skillcut/ch0217/Lightmap-0_comp_dir.png",
         "assets/mx/scenes/skillcut/ch0217/Lightmap-0_comp_light.png",
@@ -13372,7 +13372,7 @@
     "FullPatch_093.zip": {
       "name": "FullPatch_093.zip",
       "size": 52370035,
-      "sha256": "01f85c7664ff999b4059f9ce1850c26cb6f2174b3a2513778b139298690dafa2",
+      "sha256": "b79b23ac7cd57e25cb34cfd7715b8747bcb1779c5c63069988b550c0e999c4fa",
       "outputs": [
         "campaign/background/hexa_back_01.png",
         "campaign/background/hexa_back_03.png"
@@ -13381,7 +13381,7 @@
     "FullPatch_094.zip": {
       "name": "FullPatch_094.zip",
       "size": 45540628,
-      "sha256": "d259cabc1d2e2341e9f2f6e90202d4c846ec0b179211765d0b2ba908857d9472",
+      "sha256": "da3e30dc5438f01a27eba39f51cf6ecccd2479311f24a46dd2e87a9e2a4e19e9",
       "outputs": [
         "assets/mx/spinebackground/arona_workpage_daytime_02/arona_workpage_daytime_2.png",
         "assets/mx/spinebackground/arona_workpage_daytime_02/arona_workpage_daytime_2_2.png",
@@ -13427,7 +13427,7 @@
     "FullPatch_095.zip": {
       "name": "FullPatch_095.zip",
       "size": 52062313,
-      "sha256": "7d82b607314fe212c836d7518b4c97e4acf50a0a48149582a2105c581342b935",
+      "sha256": "988859e222fefb1bd73378476d555cb76017288180f137b0ef6d64ae92cb2959",
       "outputs": [
         "assets/mx/spinebackground/spinebg/SC200004_01.png",
         "assets/mx/spinebackground/spinebg/SC200004_01_2.png",
@@ -13514,7 +13514,7 @@
     "FullPatch_096.zip": {
       "name": "FullPatch_096.zip",
       "size": 52039396,
-      "sha256": "bc12d98af1f11584477562da6fcd1328f9ce1da160a9dda8bbdd82f5f1b5f60d",
+      "sha256": "493cbb11dc46ac4cb64fd595e5a8f8e4c28ce5915cc14ace676b3965f2f717ff",
       "outputs": [
         "assets/mx/spinecharacters/ch0089_spr/CH0089_spr.png",
         "assets/mx/spinecharacters/ch0092_spr/CH0092_spr.png",
@@ -13615,7 +13615,7 @@
     "FullPatch_097.zip": {
       "name": "FullPatch_097.zip",
       "size": 52050913,
-      "sha256": "9daf165dbd2fc27fc828b54684692f79bc9af14dba8b9effce5661742cd7cbeb",
+      "sha256": "7fe915654b9e0c6d45a926e04d60be3025b42dde68d1c7bd97ef310682de3147",
       "outputs": [
         "assets/mx/spinecharacters/ch0230_spr/CH0230_spr.png",
         "assets/mx/spinecharacters/ch0231_spr/CH0231_spr.png",
@@ -13735,13 +13735,13 @@
     "FullPatch_098.zip": {
       "name": "FullPatch_098.zip",
       "size": 48520116,
-      "sha256": "811ae4937f0cc1a6dae3bdb9306e3aec6d800662b6325b228b4d37197193995a",
+      "sha256": "9afae9956da4db53079379ddf9b88183efa5d9e25d90ea558d99ea84a627e483",
       "outputs": []
     },
     "FullPatch_099.zip": {
       "name": "FullPatch_099.zip",
       "size": 52494726,
-      "sha256": "4aca5069394afd2664a5e7987aff0b93e44e2198e63aa2ff98cd27cd3ce93108",
+      "sha256": "a1fe9302e7fe94010c5e73ddcc62b7cd433a9de7c1cfc4565ce816f8609dc688",
       "outputs": [
         "assets/mx/spinecharacters/np0014_spr/NP0014_spr.png",
         "assets/mx/spinecharacters/np0015_spr/NP0015_spr.png",
@@ -13884,7 +13884,7 @@
     "FullPatch_100.zip": {
       "name": "FullPatch_100.zip",
       "size": 52174770,
-      "sha256": "411ac22399e15773a15a8e38fe777dda4074ff4ade27e07c2ecffcc97d2d95f8",
+      "sha256": "fd36d5e7066742c6f9eefabcbc702f6911aa204aedc94f03569db31d5372b62c",
       "outputs": [
         "assets/mx/spinecharacters/np0162_spr/NP0162_spr.png",
         "assets/mx/spinecharacters/np0163_spr/NP0163_spr.png",
@@ -14015,7 +14015,7 @@
     "FullPatch_101.zip": {
       "name": "FullPatch_101.zip",
       "size": 49736513,
-      "sha256": "3036646f164ffce2a86f3be3b435c9a3df775761fdc12690f5e03954e561d566",
+      "sha256": "414dfad8a30b8515ca11ad6d9fa9cc7de5801da767679a63a2b496fdcc3907fe",
       "outputs": [
         "assets/mx/spinecharacters/reizyo_spr/reizyo_spr.png",
         "assets/mx/spinecharacters/robot2_division_spr/robot2_division_spr.png",
@@ -14092,7 +14092,7 @@
     "FullPatch_102.zip": {
       "name": "FullPatch_102.zip",
       "size": 51427905,
-      "sha256": "75228e4d22f833500dd371265d29f76d97890ba820a8a37e84d7c94a88ab7291",
+      "sha256": "862588e8889337d5d82c0e132b1a8949c42ca3cb4a32ded4ec60f9dc822a1a4e",
       "outputs": [
         "assets/mx/spinelobbies/azusa_home/Azusa_home.png",
         "assets/mx/spinelobbies/azusa_home/Azusa_home2.png",
@@ -14141,7 +14141,7 @@
     "FullPatch_103.zip": {
       "name": "FullPatch_103.zip",
       "size": 51305911,
-      "sha256": "d07d2e9d3b04641acb4eb1454eb93e3d6e646ae53db75154fdd41441f24db9f9",
+      "sha256": "c7455161861cf44d80f801e1c469206b4b1f50b8f16f4383af42be4cf229317c",
       "outputs": [
         "assets/mx/spinelobbies/ch0087_home/CH0087_home.png",
         "assets/mx/spinelobbies/ch0087_home/CH0087_home2.png",
@@ -14189,7 +14189,7 @@
     "FullPatch_104.zip": {
       "name": "FullPatch_104.zip",
       "size": 51670170,
-      "sha256": "ef0921659cfcbe1f9e0d4c22c577180b648e724c78368af843f5f7a5a26b2c1d",
+      "sha256": "08e5965eef32c485962820d870488afd9aa1d35597abeadebc7d85441f844d49",
       "outputs": [
         "assets/mx/spinelobbies/ch0124_home/CH0124_home.png",
         "assets/mx/spinelobbies/ch0124_home/CH0124_home2.png",
@@ -14240,7 +14240,7 @@
     "FullPatch_105.zip": {
       "name": "FullPatch_105.zip",
       "size": 50223744,
-      "sha256": "d2ac163d8aa840ae64a6e4f8c06f121a84d28a5060c37e1d9147329d0f41b9b4",
+      "sha256": "d076ac3a9132f9b95fabbd9e4e113c01923c4714cb3b301f600f84d45734d71d",
       "outputs": [
         "assets/mx/spinelobbies/ch0164_home/CH0164_home.png",
         "assets/mx/spinelobbies/ch0164_home/CH0164_home_2.png",
@@ -14280,7 +14280,7 @@
     "FullPatch_106.zip": {
       "name": "FullPatch_106.zip",
       "size": 50437190,
-      "sha256": "a9eeb46bfeedf4895599764ed02964979b41e93e0877d16062bb1f6f0e4d91a7",
+      "sha256": "5b6f5c2ab66779120319a3be08171d57793ea7da232921fae337f6700616c86c",
       "outputs": [
         "assets/mx/spinelobbies/ch0180_home/CH0180_home.png",
         "assets/mx/spinelobbies/ch0180_home/CH0180_home2.png",
@@ -14328,7 +14328,7 @@
     "FullPatch_107.zip": {
       "name": "FullPatch_107.zip",
       "size": 52220612,
-      "sha256": "314f7345c6f8a48032603044d60440139f817d35a0bf6d2f25f4b2683e65ccf0",
+      "sha256": "4fa6e76c5906f7c9e0aefe66942434f2f84f1c7988f25545f936aae0d1aca10b",
       "outputs": [
         "assets/mx/spinelobbies/ch0194_home/CH0194_home.png",
         "assets/mx/spinelobbies/ch0194_home/CH0194_home2.png",
@@ -14379,7 +14379,7 @@
     "FullPatch_108.zip": {
       "name": "FullPatch_108.zip",
       "size": 52033342,
-      "sha256": "bc53c1cf2167034cc2fd750ad8f8ad9c01b653ce00071706a0b6fabf6bb91634",
+      "sha256": "f221f0b4e801785e6ccf2d5ab79b63e6da5e67b8f74ab3afa21a6ef056cf6f73",
       "outputs": [
         "assets/mx/spinelobbies/ch0215_home/CH0215_home.png",
         "assets/mx/spinelobbies/ch0215_home/CH0215_home2.png",
@@ -14431,7 +14431,7 @@
     "FullPatch_109.zip": {
       "name": "FullPatch_109.zip",
       "size": 52394765,
-      "sha256": "10b3b5e2f7f70df8d7e6ef38c1173fd7b2869f55131a076b6edf997803a1db86",
+      "sha256": "7d184a86ac9cb8cb002ae7b7dcf2b19c2ac589350638d33823db8918705dc32c",
       "outputs": [
         "assets/mx/spinelobbies/ch0233_home/CH0233_home.png",
         "assets/mx/spinelobbies/ch0233_home/CH0233_home2.png",
@@ -14484,7 +14484,7 @@
     "FullPatch_110.zip": {
       "name": "FullPatch_110.zip",
       "size": 51104756,
-      "sha256": "133161dfb2c563563a8ce58d5f711d1b24cf656c7e8a87f0abca38a441a1688c",
+      "sha256": "5e9dcb6d8d6a6cb116ca5ea425871bcb70ffdad4eae4bc576b7462c19a52c49e",
       "outputs": [
         "assets/mx/spinelobbies/ch0259_home/CH0259_home.png",
         "assets/mx/spinelobbies/ch0259_home/CH0259_home_2.png",
@@ -14531,7 +14531,7 @@
     "FullPatch_111.zip": {
       "name": "FullPatch_111.zip",
       "size": 49981814,
-      "sha256": "7c34ab2bd04e7c323173c9eecdf755a10e1e4ab7c07f54bcf1392a3847fe2f2c",
+      "sha256": "85d76bc8bb2bd8059c12ce5760feb238d38fd15250bac55f5c9a5fd02045c535",
       "outputs": [
         "assets/mx/spinelobbies/ch0275_home/CH0275_home.png",
         "assets/mx/spinelobbies/ch0275_home/CH0275_home_2.png",
@@ -14581,7 +14581,7 @@
     "FullPatch_112.zip": {
       "name": "FullPatch_112.zip",
       "size": 49995220,
-      "sha256": "665296d34b276886e496ca38b38d5cf7ecc723015489db427cb3ccac16692a16",
+      "sha256": "cf1f9b44d93cd59d04632c54228530dbaebfde3d36a9124796212261c7d29c20",
       "outputs": [
         "assets/mx/spinelobbies/ch0297_home/CH0297_home.png",
         "assets/mx/spinelobbies/ch0297_home/CH0297_home_2.png",
@@ -14629,7 +14629,7 @@
     "FullPatch_113.zip": {
       "name": "FullPatch_113.zip",
       "size": 51045563,
-      "sha256": "f6c554b22baf48e4a814869dbef72be70d563ad72206093482397bb9d0eb68b6",
+      "sha256": "5f7663819fda39b5ddfb7db51e7e10aed8c097e08077d27af008cdece78cafb0",
       "outputs": [
         "uis/00_images/Academy_Complete_BG.png",
         "uis/00_images/Attendance_Bg_Pen.png",
@@ -15937,7 +15937,7 @@
     "FullPatch_114.zip": {
       "name": "FullPatch_114.zip",
       "size": 52319397,
-      "sha256": "65d00976b68247848a405b32ed4b22db92da2fb3be36d73e097786805d2a154f",
+      "sha256": "816a0f0b3277b3288fd21bd330a3ae2c3192a12a21811df3a5bf68e3367e9ad7",
       "outputs": [
         "assets/mx/spinelobbies/ch0340_home/CH0340_home.png",
         "assets/mx/spinelobbies/ch0340_home/CH0340_home_2.png",
@@ -15979,7 +15979,7 @@
     "FullPatch_115.zip": {
       "name": "FullPatch_115.zip",
       "size": 49808261,
-      "sha256": "67e19a0bd1b5a9fc9386199d2dd82bacfe303558af0b486c0c4da9417e1747c8",
+      "sha256": "882ec071272aa648f07f19abcc6e1ac03977d03e291c4797326f78d613c13ef3",
       "outputs": [
         "assets/mx/spinelobbies/ch0379_home/CH0379_home.png",
         "assets/mx/spinelobbies/ch0379_home/CH0379_home_2.png",
@@ -16028,7 +16028,7 @@
     "FullPatch_116.zip": {
       "name": "FullPatch_116.zip",
       "size": 50727949,
-      "sha256": "e1edce58c05d95dc6cd0de96d81190d5d72e27de9f644c76e20702a333ad590f",
+      "sha256": "bc5131de94effe1336b4ed3f19ebd2fa02cbe96a5331da02a935385174cb4889",
       "outputs": [
         "assets/mx/spinelobbies/haruka_home/Haruka_home.png",
         "assets/mx/spinelobbies/haruka_home/Haruka_home2.png",
@@ -16075,7 +16075,7 @@
     "FullPatch_117.zip": {
       "name": "FullPatch_117.zip",
       "size": 52298928,
-      "sha256": "9dcae857144e543c13ffd9aa29930ccbce1f29390ef7a3fe616d26b8f6f4f0b2",
+      "sha256": "8e5ec9bf3591f7cd02f192286eddd181290685ef05f8b377362b7914df9b5605",
       "outputs": [
         "assets/mx/spinelobbies/kayoko_home/Kayoko_home.png",
         "assets/mx/spinelobbies/kayoko_home/Kayoko_home2.png",
@@ -16127,7 +16127,7 @@
     "FullPatch_118.zip": {
       "name": "FullPatch_118.zip",
       "size": 51600791,
-      "sha256": "cb1ab3c33ce9e581decc23a5015164bae7363f56c538521262a7273c8cdf6f65",
+      "sha256": "f9ac50aaeae27a7e85998dafe5a758daf23b6cdbc3d1ac8c4f10419ec7196189",
       "outputs": [
         "assets/mx/spinelobbies/moe_home/Moe_home.png",
         "assets/mx/spinelobbies/moe_home/Moe_home2.png",
@@ -16172,7 +16172,7 @@
     "FullPatch_119.zip": {
       "name": "FullPatch_119.zip",
       "size": 52235109,
-      "sha256": "d2e01574fbe5bc573b85492bd2b5b03db3980a32379e0da2c481f21a28565c85",
+      "sha256": "628bad07d5ca43812cb8b7ef57680ae04f3fb7e2c54f4f69024cedcac1924ef1",
       "outputs": [
         "assets/mx/spinelobbies/serika_newyear_home/Serika_Newyear_home.png",
         "assets/mx/spinelobbies/serika_newyear_home/Serika_Newyear_home2.png",
@@ -16226,7 +16226,7 @@
     "FullPatch_120.zip": {
       "name": "FullPatch_120.zip",
       "size": 49919694,
-      "sha256": "53ad0feb6efa476aba5e61bafc6041c3a1124f21a3ff7f3a8edd9199ac43a922",
+      "sha256": "f562be0d5b2074300c4a7c103b2a8aa087adc8f2f03ee2d39b4c9fb6828ee0a4",
       "outputs": [
         "uis/01_common/14_charactercollect/BG_183LabRoom.png",
         "uis/01_common/14_charactercollect/BG_AbydosCouncilRoom3_Sunset_Collection.png",
@@ -16641,7 +16641,7 @@
     "FullPatch_121.zip": {
       "name": "FullPatch_121.zip",
       "size": 41872161,
-      "sha256": "e3977a9ed03eab350953d9a0eabd501cf300ffc2ee2a560e4505d0c56d944c6f",
+      "sha256": "4eadba8c0495efd9e67d2ad9458582c47f2eaa715a82d3da2282ff41c08bffa7",
       "outputs": [
         "assets/mx/undercover/characters/Aris_Original_Body.png",
         "assets/mx/undercover/characters/Aris_Original_Body_Mask.png",
@@ -16748,43 +16748,43 @@
     "FullPatch_122.zip": {
       "name": "FullPatch_122.zip",
       "size": 52191429,
-      "sha256": "8c1017c2d79effe69fefc1204f1cd506c767e71992d2b6e96c20405b260b5d97",
+      "sha256": "39f3e6bf7ec351143efaaa2d66a8cc8bb8ba2461a10b703d4bb4e0c946f75200",
       "outputs": []
     },
     "FullPatch_123.zip": {
       "name": "FullPatch_123.zip",
       "size": 51014352,
-      "sha256": "706e638d8ffa5bb412025f934aeb564950e5230d8a19119bfd515658402424b1",
+      "sha256": "2c9918f6343188c4957c704ccf7813aefd9f93acf197272cff939ec9a6aa8eb2",
       "outputs": []
     },
     "FullPatch_124.zip": {
       "name": "FullPatch_124.zip",
       "size": 50956632,
-      "sha256": "9daf5797288f8d152c01a0dbffa1d51fb9ce2145d79df661f4694d468be2fd13",
+      "sha256": "d7e43daabde08bb3bf5a19b1237492ac78db27e6406c21ff917070b3ac50fae0",
       "outputs": []
     },
     "FullPatch_125.zip": {
       "name": "FullPatch_125.zip",
       "size": 51870380,
-      "sha256": "e06ceefbc94045db9680b42c3d642e3bc45e443b29b008369ade5319eacd463e",
+      "sha256": "1c622c5444d99f9a609cae20613a206cbc9edaa71d37e9978dd1202042c06992",
       "outputs": []
     },
     "FullPatch_126.zip": {
       "name": "FullPatch_126.zip",
       "size": 50109760,
-      "sha256": "790562c773e31a1df021dd1faf227bec74144e4eaa4eb7fa4385702649e34ac8",
+      "sha256": "2975a290300f9ac7a62b0cbd543facc9d0b337a47368565ad967478f6457cccc",
       "outputs": []
     },
     "FullPatch_127.zip": {
       "name": "FullPatch_127.zip",
       "size": 52070913,
-      "sha256": "bcb5f19cbb980696bf982f9e1d385f609d92c595949ecdd9f888fac9c738b640",
+      "sha256": "8c42e2d3732f23e1dfd63d83b547c13a601d8c83f79baf4f41503337dad01f24",
       "outputs": []
     },
     "FullPatch_128.zip": {
       "name": "FullPatch_128.zip",
       "size": 49475342,
-      "sha256": "72f8b43e89f1bc5af05abeed1efc7707eedfe3e31130149200434093922d0d60",
+      "sha256": "5515f7a074ef03d60a77c98d181524c7832a437cf84431942440510ed6507984",
       "outputs": [
         "uis/01_common/16_cafeitem/Abydosclassroombg.png",
         "uis/01_common/16_cafeitem/Ariussummerbg.png",
@@ -18709,13 +18709,13 @@
     "FullPatch_129.zip": {
       "name": "FullPatch_129.zip",
       "size": 49703007,
-      "sha256": "e8a19519df3c9f7ba17b9dc6a011b5a40f6aabfdaf2ca78c8dd1b25f5c4f0cdf",
+      "sha256": "72d4f0dee449b1ede77aebfcc827fcb805ceac26280f2a6de416141af4ee20a7",
       "outputs": []
     },
     "FullPatch_130.zip": {
       "name": "FullPatch_130.zip",
       "size": 52048384,
-      "sha256": "b34f70f86f191a6e248b1dd10971c76244884ae71aa22f9833331a477a9b8270",
+      "sha256": "bf26022c4ef07a359a838b7429f1ca72e7e9d3b7407550162fa8035199a9169b",
       "outputs": [
         "uis/01_common/23_tutorialfailure/TutorialFailureImage_MultiFloorRaid_EN0009_03_Jp.png",
         "uis/01_common/23_tutorialfailure/TutorialFailureImage_MultiFloorRaid_EN0009_03_Kr.png",
@@ -19298,7 +19298,7 @@
     "FullPatch_131.zip": {
       "name": "FullPatch_131.zip",
       "size": 52458001,
-      "sha256": "5100f5cfe8b32baeb79f83776023c2929ca327ae617346a70679338c054fc0f3",
+      "sha256": "c5fca721c897f1d58450be62b80f1b23873a354863ece71290b3c40e9e43cda9",
       "outputs": [
         "uis/01_common/40_gear/Gear_Icon_10000.png",
         "uis/01_common/40_gear/Gear_Icon_10001.png",
@@ -21601,7 +21601,7 @@
     "FullPatch_132.zip": {
       "name": "FullPatch_132.zip",
       "size": 52986106,
-      "sha256": "f310f534655e4b17f90037f28509a183f7674bf6e727cd3efa51346fa1c114da",
+      "sha256": "d7f5d7af25422a9c52327a1f7c6c1eb975449494fa128ae80bc4f1ad07b1721e",
       "outputs": [
         "ui/charactergrowthfx/FX_TEX_Bulletline_10_Clamp.png",
         "ui/charactergrowthfx/FX_TEX_Img_StarIcon_01.png",
@@ -21641,13 +21641,13 @@
     "FullPatch_133.zip": {
       "name": "FullPatch_133.zip",
       "size": 52764514,
-      "sha256": "702ae9181984268152d624100e0296fdc843d0ea9e8b59fd653ec954df3222f6",
+      "sha256": "5f9d9326d344bdcc3df4d5cb5bedcc098c30d78e610bb4d05245d2d2bec1c60a",
       "outputs": []
     },
     "FullPatch_134.zip": {
       "name": "FullPatch_134.zip",
       "size": 52364234,
-      "sha256": "02c13d73177596a4dc01752436309dfd52fcf4bb253a9dd5efba120a6509d598",
+      "sha256": "8110a150801d5c6c394cda5825199332cd2a35c004507631a410a87ec0fc8d41",
       "outputs": [
         "uis/02_tactics/06_raid/Boss_Portrait_EN0022_Insane_Lobby.png",
         "uis/02_tactics/06_raid/Boss_Portrait_EN0022_Lobby.png",
@@ -21829,7 +21829,7 @@
     "FullPatch_135.zip": {
       "name": "FullPatch_135.zip",
       "size": 42159923,
-      "sha256": "9140efc5786f4c9143c9d3843f461986f534c2d21b7f080106de745beafcb077",
+      "sha256": "10128954cafec650091a2467e8d4942e8d43e0beb585dea6aa07fe1dfa5c1b70",
       "outputs": [
         "minigame/card/image/cards/Card_Default_Icon_Equipment.png",
         "minigame/card/image/cards/Card_Default_Icon_Event.png",
@@ -21982,7 +21982,7 @@
     "FullPatch_136.zip": {
       "name": "FullPatch_136.zip",
       "size": 50414592,
-      "sha256": "21b93ef6dcf7b6bcc9be9f65f306bb506d564e5b9c6901e7a2f44c0b303a3794",
+      "sha256": "128201d11ea2a73a5af8968691fb9c72e755868d09f53c5628bcf5a67f26b20f",
       "outputs": [
         "assets/mx/characters/ch0336/CH0336_Body.png",
         "assets/mx/characters/ch0336/CH0336_Body_Mask.png",
@@ -22180,19 +22180,19 @@
     "FullPatch_137.zip": {
       "name": "FullPatch_137.zip",
       "size": 922619,
-      "sha256": "c666536db5df2449a33be0d32e06720f0e6734656fda84af169f08c0a5cd73f8",
+      "sha256": "6a7028bd1477073601f7b03ba241cf0b6a2d6239a1fd264d6279af6b58975b4e",
       "outputs": []
     },
     "FullPatch_138.zip": {
       "name": "FullPatch_138.zip",
       "size": 68608708,
-      "sha256": "6060ca0528d9594deba8d4a1669d0c448258dfda171c408058af2288b68c7603",
+      "sha256": "3d45f0c46af899d9fb0bf4fd0a5fe12884091bb229c51a38f52a4d5fb44d63b0",
       "outputs": []
     },
     "FullPatch_139.zip": {
       "name": "FullPatch_139.zip",
       "size": 50760375,
-      "sha256": "431a1a4f93f48b8bd7600ecdacbd9418fdba2537b53058c181f06745ec418673",
+      "sha256": "4599d2f2e2f59b783010a6fb5df9573c575b90326a181d2c0bf4070e9bae4195",
       "outputs": [
         "assets/mx/characters/ch0326/CH0326_Body.png",
         "assets/mx/characters/ch0326/CH0326_Body_Mask.png",
@@ -22383,7 +22383,7 @@
     "FullPatch_140.zip": {
       "name": "FullPatch_140.zip",
       "size": 51914129,
-      "sha256": "6c50e40315f2e55775571c46bb33181becfbb067a380d3c19088c3a990634056",
+      "sha256": "b8ab667e7a92c029688944be2a2c0874c759dad5a8bfb3c1343ba9647c73fb77",
       "outputs": [
         "ui/ninepatch_basic.png"
       ]
@@ -22391,7 +22391,7 @@
     "FullPatch_141.zip": {
       "name": "FullPatch_141.zip",
       "size": 52477994,
-      "sha256": "bfbfc07a6585e634d8eb08567eaeece3037c95eff9baf98097b7199f70c2fbae",
+      "sha256": "f3ef752108ac447a9453d00c3f16f4c535a6e32b018830bcc4a34212d0ac3c72",
       "outputs": [
         "assets/mx/characters/ch0332/CH0332_Bike.png",
         "assets/mx/characters/ch0332/CH0332_Bike_Mask.png",
@@ -22559,7 +22559,7 @@
     "FullPatch_142.zip": {
       "name": "FullPatch_142.zip",
       "size": 52501586,
-      "sha256": "91c5f3c9878fffa1140854ae7d234c7cbfe9dfd1ff5c554b5fb9b9c58241bc81",
+      "sha256": "e27d8f24cf8270b8389a139d2d1c96f84d8de601082052b12c75a8bf8f2811ff",
       "outputs": [
         "assets/mx/characters/ch0337_scenario/CH0337_Scenario_Body.png",
         "assets/mx/characters/ch0337_scenario/CH0337_Scenario_Body_Mask.png",
@@ -22655,7 +22655,7 @@
     "FullPatch_143.zip": {
       "name": "FullPatch_143.zip",
       "size": 52472897,
-      "sha256": "f2917a800aef0288eff4446e3340aa6c1ac4f4c9ead39aa7dd39729564bbe04f",
+      "sha256": "b8c51591aeb7e1fe8a32499cc6633ae011f4025ba330689210c269f5acc9c74c",
       "outputs": [
         "assets/mx/scenes/mxcommon/Common_Fog_03.png",
         "assets/mx/scenes/mxcommon/Common_light_01.png",
@@ -22862,7 +22862,7 @@
     "FullPatch_144.zip": {
       "name": "FullPatch_144.zip",
       "size": 49703946,
-      "sha256": "1833301c3c3ddec6fe848ace3913daed23e27e5877eccc648ad3b38775013512",
+      "sha256": "c597476d3ee49a87b211e977df139472a50586c426736381312fafcd5a8fa142",
       "outputs": [
         "uis/00_images/banner/CharacterAdaptation_Enter_S01_Jp.png",
         "uis/00_images/banner/CharacterAdaptation_Enter_S01_Kr.png",
@@ -23415,7 +23415,7 @@
     "FullPatch_145.zip": {
       "name": "FullPatch_145.zip",
       "size": 52178586,
-      "sha256": "9736ba67f0e41a9ddff6cb9d7a65328c2096616a201ea54f94a7703ca952230e",
+      "sha256": "a6f5bc79483778bd5ac2f071d4fb1e73b027522626939e5b04535bd9046be219",
       "outputs": [
         "assets/mx/spinelobbies/ch0319_home/CH0319_home.png",
         "assets/mx/spinelobbies/ch0319_home/CH0319_home_2.png",
@@ -23459,7 +23459,7 @@
     "FullPatch_146.zip": {
       "name": "FullPatch_146.zip",
       "size": 51676616,
-      "sha256": "23817cf73036f0cde8b6654cceec10452115d198276172176381086cac6c5195",
+      "sha256": "8328dd66e35964e21ad7d8871ac884f3667f3daded908b5e4a264e4f0f6743f1",
       "outputs": [
         "assets/mx/spinelobbies/ch0335_home/CH0335_home.png",
         "assets/mx/spinelobbies/ch0335_home/CH0335_home_2.png",
@@ -23471,7 +23471,7 @@
     "FullPatch_147.zip": {
       "name": "FullPatch_147.zip",
       "size": 52553576,
-      "sha256": "b703f0f7b3ab9b587460bfe13c9f845c8fa8f9de21c234a40a4a7695283bbeba",
+      "sha256": "fc87a426d2082d636d14fe90e090a817dedd507e0d2c8ed40f88224b47c748f6",
       "outputs": [
         "field/fx/tex/FX_TEX_Fade_Circle.png"
       ]
@@ -23479,7 +23479,7 @@
     "FullPatch_148.zip": {
       "name": "FullPatch_148.zip",
       "size": 52235557,
-      "sha256": "68f1da0f304af5d3b805d66dc58b50b7916dd321d0cb918a3caf30d0390c0ac6",
+      "sha256": "cba76b9460649b0cd54057f249a2898241436d12c37f8fb276e9008791488485",
       "outputs": [
         "assets/mx/spinelobbies/mxcommon/0.png",
         "assets/mx/spinelobbies/mxcommon/Ex_fx_02.png",
@@ -23640,7 +23640,7 @@
     "FullPatch_149.zip": {
       "name": "FullPatch_149.zip",
       "size": 52507728,
-      "sha256": "b26eb9699f713aab7d68cc8af7dafb1435334e915c1494b3ef39e9ff4941315d",
+      "sha256": "06a61426d1842b773eb3099692a33a4deb09a517dc96647ac9636e10d8af0b3b",
       "outputs": [
         "uis/01_common/02_equipment/Equipment_Icon_Badge_Tier1.png",
         "uis/01_common/02_equipment/Equipment_Icon_Badge_Tier10.png",
@@ -25956,7 +25956,7 @@
     "FullPatch_150.zip": {
       "name": "FullPatch_150.zip",
       "size": 32430132,
-      "sha256": "f9516fff4ba0617cb943c3590f80152dcf9f9e7dfa978337c2cb9e4859a6ef96",
+      "sha256": "f97d2081a1bc5bc58a85c96def3c8bbbb63563ca5a0296889420697100d84165",
       "outputs": [
         "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_10810_01.png",
         "uis/01_common/27_eventcontent/collectioncg/Event_Photo_CollectionCG_10810_02.png",
@@ -26471,7 +26471,7 @@
     "FullPatch_151.zip": {
       "name": "FullPatch_151.zip",
       "size": 73289832,
-      "sha256": "e9fa4a32ba9e88d06a93619bd77df00243af9952f734b41a81702239c1efa2ed",
+      "sha256": "e9f00da9aebc506ac65b057600824c0aedcd96612765c4916278bc0377ec44c1",
       "outputs": [
         "uis/01_common/27_eventcontent/main_bgimage/Event_CgCollection_Stage_Bg_803.png",
         "uis/01_common/27_eventcontent/main_bgimage/Event_CgCollection_Stage_Bg_808.png",
@@ -26618,7 +26618,7 @@
     "FullPatch_152.zip": {
       "name": "FullPatch_152.zip",
       "size": 50228134,
-      "sha256": "cd288f4f004ee116b992490af2ea123c0201de8e8ef5ac92881abd7567c3ab8d",
+      "sha256": "bbd31fcc225391471a5b957820b7587516b4683a578f04b077d83235aee9973f",
       "outputs": [
         "uis/01_common/27_eventcontent/main_bgimage/Event_Main_BoxGacha_Bg_856.png",
         "uis/01_common/27_eventcontent/main_bgimage/Event_Main_CardShop_Bg_850.png",
@@ -26767,7 +26767,7 @@
     "FullPatch_153.zip": {
       "name": "FullPatch_153.zip",
       "size": 2534894,
-      "sha256": "8688392345adc338d3d47336129a7f299fc24b39325ca4ed00da039178423597",
+      "sha256": "36c59f79941dd392a75e5f54edb6b4d31c7aad21c058bdc912f7f968b4b9b1b1",
       "outputs": [
         "uis/01_common/27_eventcontent/omikujiimg/Img_Omikuji_Bucket_809.png",
         "uis/01_common/27_eventcontent/omikujiimg/Img_Omikuji_Bucket_Common.png",
@@ -26806,7 +26806,7 @@
     "FullPatch_154.zip": {
       "name": "FullPatch_154.zip",
       "size": 199603857,
-      "sha256": "35f45f72884cf51fffc8f47d1599c2b31f5f50f463a44f781c4e6f74befad455",
+      "sha256": "c0eee09d36f0f0e61f715f752cee586369aa29a120d14b053a19c879f22ff405",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10801_1_Jp.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10801_1_Kr.png",
@@ -27493,7 +27493,7 @@
     "FullPatch_155.zip": {
       "name": "FullPatch_155.zip",
       "size": 46409112,
-      "sha256": "da15733c1e818081cc699df4350c3e7be59f293f6ca83dd82a140ad180e8168d",
+      "sha256": "111dc1b6d84a96afda1ae736816d876a3444727423afcc6e9343a468ca2e8dbe",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10838_1_jp.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10838_1_kr.png",
@@ -27662,7 +27662,7 @@
     "FullPatch_156.zip": {
       "name": "FullPatch_156.zip",
       "size": 46134427,
-      "sha256": "932e8de20f308dc3f200d69d2902c76493d7f7da80533203c280f463b9e73331",
+      "sha256": "fb4332cddddd356625d93f498c5d47833009738a58ebb9fe3a3bb1e7d52b356c",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10842_1_Jp.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10842_1_Kr.png",
@@ -27835,7 +27835,7 @@
     "FullPatch_157.zip": {
       "name": "FullPatch_157.zip",
       "size": 51443768,
-      "sha256": "4492cf0d00c2665480fe7eaf685552beaca64a9641687389f2ca6756258a7404",
+      "sha256": "f8d7ca70a6c8ae80e1218c6d39cc78aee0de9cefb286d405a07aaa100c3cc407",
       "outputs": [
         "ui/ys_bg_corner_none.png",
         "uis/03_scenario/03_emoticon/sprite/Emoji_Bulb_1.png",
@@ -27880,8 +27880,8 @@
     },
     "FullPatch_158.zip": {
       "name": "FullPatch_158.zip",
-      "size": 20341815,
-      "sha256": "700bd7775d9377c3872335e925135f8d3810d2bd8fbfee47e4bd53cf3bc5e438",
+      "size": 27082740,
+      "sha256": "adfb03d786c03cebeefd91d787b98e4d84249a70cee6e2a00b605215298c7208",
       "outputs": [
         "assets/mx/spinecharacters/erika_spr/erika_spr.png",
         "uis/01_common/01_character/Student_Portrait_CH0315.png",
@@ -27939,7 +27939,7 @@
     "FullPatch_159.zip": {
       "name": "FullPatch_159.zip",
       "size": 51990547,
-      "sha256": "6c47526a5701b828735d14d3f43accdc430f22fcc3f17259d50f7e0b4dc3550d",
+      "sha256": "78ae8f191481b8c18a8d920bde0230e15b8bf93119ae6127156939ea73b1839c",
       "outputs": [
         "uis/01_common/28_information/Information_Arena_Season10_01_Jp.png",
         "uis/01_common/28_information/Information_Arena_Season10_01_Kr.png",
@@ -28086,7 +28086,7 @@
     "FullPatch_160.zip": {
       "name": "FullPatch_160.zip",
       "size": 51968068,
-      "sha256": "54a75b496e30110a10639c07d9073804c7fdd762c7b85d8b24ccce430e7142f5",
+      "sha256": "598d0acf953cbcb7e7ad1348f841cbf04d26b432bcc5ab18d18ed3fba91c5959",
       "outputs": [
         "uis/01_common/28_information/Information_Arena_Season12_01_Jp.png",
         "uis/01_common/28_information/Information_Arena_Season12_01_Kr.png",
@@ -28768,7 +28768,7 @@
     "FullPatch_161.zip": {
       "name": "FullPatch_161.zip",
       "size": 45808233,
-      "sha256": "33e64a14a77572a50efdfaee2f624a8cff4d1e6b23814b9b31b56455145d8bfa",
+      "sha256": "5e2946995c4f81c705a0f3e52db64604f368b887dbcb879fea5c14cd0d74daf5",
       "outputs": [
         "uis/01_common/34_minigame/dreammaker/Dreammaker_ImgFont_Failed.png",
         "uis/01_common/34_minigame/dreammaker/Dreammaker_ImgFont_Success.png",
@@ -29556,7 +29556,7 @@
     "FullPatch_162.zip": {
       "name": "FullPatch_162.zip",
       "size": 52509819,
-      "sha256": "5c7325d23f654d0cefeab249b53e7b5af86dc5b2c987bbbf73d18919f04ddfc2",
+      "sha256": "76f751e197bdd97aea74ee05431b1527e702e8a0cb1d359e49f974519a224dc9",
       "outputs": [
         "assets/mx/characters/ch0379/CH0379_Body.png",
         "assets/mx/characters/ch0379/CH0379_Body_Mask.png",
@@ -29602,7 +29602,7 @@
     "FullPatch_163.zip": {
       "name": "FullPatch_163.zip",
       "size": 51045084,
-      "sha256": "f5c88f1f13405257f30a297ddaaae8a23eea529a8317b78abcfc16e1f2471e32",
+      "sha256": "137a1bae2ed1a80dc59b3d82683b784898f965c7ca148d66f0c650676fb0bf8a",
       "outputs": [
         "uis/01_common/50_permanentraid/Bg_PermanentRaid_IntroScene.png",
         "uis/01_common/50_permanentraid/Bg_PermanentRaid_Normal.png",
@@ -29808,7 +29808,7 @@
     "FullPatch_164.zip": {
       "name": "FullPatch_164.zip",
       "size": 3646855,
-      "sha256": "d939854032753d47022517f4115be90fb234ef2223c16fe18320fe1ebf2d0f4d",
+      "sha256": "9e56d906d0c577780c665491a0bad3572238be53ecfd37aecfb9b1dab3fd2597",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_865_0_Jp.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_865_0_Kr.png",
@@ -29827,13 +29827,13 @@
     "FullPatch_167.zip": {
       "name": "FullPatch_167.zip",
       "size": 2823959,
-      "sha256": "be0d231d5e99e8e05e673f9bc4bf8b50fb289e95cc851b05e49871c2a779e447",
+      "sha256": "07410910f89d410b6c188a41e4a009545ec7661af7c3f6cfe37a4af19386a584",
       "outputs": []
     },
     "FullPatch_175.zip": {
       "name": "FullPatch_175.zip",
       "size": 879617,
-      "sha256": "cdac0a4909440735ca92481c54efb668da50230f40a37b9cf949140497eb71e1",
+      "sha256": "49097a8c4879bb917413302e29d70da8d5e7de43c9cce580f885867da9e0fb50",
       "outputs": [
         "uis/01_common/28_information/Information_Treasure_06_Jp.png",
         "uis/01_common/28_information/Information_Treasure_06_Kr.png",
@@ -29844,27 +29844,81 @@
     "FullPatch_176.zip": {
       "name": "FullPatch_176.zip",
       "size": 10148919,
-      "sha256": "2ee918594d75bf8a2bf661d17fa949da3cfe926593fe2fad032511657df08fbf",
+      "sha256": "f01ba61b4cc1f3b28a6cb04dfc8a4396bdacaa3a0400d8ab8fe1874142d538fa",
       "outputs": [
         "assets/mx/scenes/mxcommon/grid.png"
       ]
     },
     "FullPatch_179.zip": {
       "name": "FullPatch_179.zip",
-      "size": 10336301,
-      "sha256": "ac05c07fe01515d04c3d92707a5f117d895b69c90ffc2ddfb506fc69479d18ab",
-      "outputs": []
+      "size": 24630528,
+      "sha256": "fce92ce7c48ff4535ccb0b925b582b1f6f36dabfe9636ad4680ef286ea04d5e7",
+      "outputs": [
+        "assets/mx/characters/ch0327/CH0327_Body.png",
+        "assets/mx/characters/ch0327/CH0327_Body_Mask.png",
+        "assets/mx/characters/ch0327/CH0327_Emoji.png",
+        "assets/mx/characters/ch0327/CH0327_EyeMouth.png",
+        "assets/mx/characters/ch0327/CH0327_Face.png",
+        "assets/mx/characters/ch0327/CH0327_Hair.png",
+        "assets/mx/characters/ch0327/CH0327_Hair_Mask.png",
+        "assets/mx/characters/ch0327/CH0327_Hair_Spec.png",
+        "assets/mx/characters/ch0327/CH0327_Halo.png",
+        "assets/mx/characters/ch0327/CH0327_Prop.png",
+        "assets/mx/characters/ch0327/CH0327_Prop02.png",
+        "assets/mx/characters/ch0327/CH0327_Prop02_Mask.png",
+        "assets/mx/characters/ch0327/CH0327_Prop_Mask.png",
+        "assets/mx/characters/ch0327/CH0327_Weapon.png",
+        "assets/mx/characters/ch0327/CH0327_Weapon_Mask.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_01.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02a.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02b.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_03.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_03a.png",
+        "assets/mx/characters/ch0327/FX_TEX_Color_12.png",
+        "assets/mx/characters/ch0327/FX_TEX_Smoke_Scroll_03k_repeat.png",
+        "assets/mx/scenes/skillcut/ch0327/Lightmap-0_comp_light.png",
+        "assets/mx/scenes/skillcut/ch0327/sb_CH0327_bg_01.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home_2.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home_3.png",
+        "uis/01_common/01_character/Student_Portrait_CH0327_Small.png",
+        "uis/01_common/03_nonequipment/Item_Icon_SecretStone_CH0327.png",
+        "uis/01_common/08_lobbyillust/Lobbyillust_Icon_CH0327_01.png",
+        "uis/01_common/08_lobbyillust/Lobbyillust_Icon_CH0327_01_Small.png",
+        "uis/01_common/14_charactercollect/Student_Portrait_CH0327_Collection.png",
+        "uis/01_common/21_enemyinfo/EnemyInfo_CH0327.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Package_Equipment_CH0327_0.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0114_0.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0169_0.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0325_0.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0326_0.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0327_0.png",
+        "uis/01_common/26_shopcontent/growthpackage/CashShop_Img_GrowthPackage_CH0327.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_1_Jp.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_1_Kr.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_2_Jp.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_2_Kr.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_4_Jp.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_4_Kr.png",
+        "uis/01_common/43_emblem/Emblem_Icon_Favor_CH0327.png",
+        "uis/02_tactics/01_character/Skill_Portrait_CH0327.png",
+        "uis/02_tactics/02_skillicon/SKILLICON_CH0327_PUBLICSKILL.png",
+        "uis/02_tactics/05_campaignboss/Champion_Hpbar_Portrait_CH0327.png",
+        "uis/03_scenario/05_mode/Mini_Chapter_19_1.png",
+        "uis/03_scenario/05_mode/Mini_Volume_19.png"
+      ]
     },
     "FullPatch_180.zip": {
       "name": "FullPatch_180.zip",
       "size": 449138,
-      "sha256": "6b88822cad8c4c3d8c0db16e438bb500e4e6a6fe0de135210b3ff35727772b6b",
+      "sha256": "12b92fe968b93ac5adafa0c07fc7ebee3297669f528c08cec4e30f80303abfcc",
       "outputs": []
     },
     "FullPatch_185.zip": {
       "name": "FullPatch_185.zip",
       "size": 1041759,
-      "sha256": "5b02eb41a68e25eaeded398bfe89c7c13f2f37835f3a2efeb52547f78b20a121",
+      "sha256": "bce7265a6911d737dafa7a35184f04f70c76d454f110e7e81d740382fd302da5",
       "outputs": [
         "assets/mx/scenes/battle/buildinghallway/Lightmap-0_comp_light.png",
         "assets/mx/scenes/battle/buildinghallway/Lightmap-0_comp_light_001.png",
@@ -29876,7 +29930,7 @@
     "FullPatch_186.zip": {
       "name": "FullPatch_186.zip",
       "size": 120222105,
-      "sha256": "74595da4b18e1473e32dce70958bcebaebe638bd102862df107035e8c7adb94d",
+      "sha256": "0977256cfbd2396a99ae77ade1ec9faaaea66da4a026724bdd54f5d53932f045",
       "outputs": [
         "uis/01_common/28_information/Information_AcademyMessanger_01_Jp.png",
         "uis/01_common/28_information/Information_AcademyMessanger_01_Kr.png",
@@ -30373,22 +30427,34 @@
     "FullPatch_187.zip": {
       "name": "FullPatch_187.zip",
       "size": 846041,
-      "sha256": "b1b9932174fab076d1c2f477a940aa85cd196fefe40f7f5b93cfd0442883144d",
+      "sha256": "a2baafd58b9f467aa6aea3f6d1a769c4385d112ed68592bb900e0a4f1564c504",
       "outputs": [
         "uis/01_common/28_information/Information_Cafe_23_Jp.png",
         "uis/01_common/28_information/Information_Cafe_23_Kr.png"
       ]
     },
-    "FullPatch_188.zip": {
-      "name": "FullPatch_188.zip",
-      "size": 27399349,
-      "sha256": "ca06d8438b67cf1206358db8470521671689e153d6cb1d647ae25df9b4a67bbf",
+    "FullPatch_190.zip": {
+      "name": "FullPatch_190.zip",
+      "size": 28361,
+      "sha256": "251e706282f93fb38b7dc665cfff6c4b58d5de3e526e0d917e9384d171fcbca6",
+      "outputs": []
+    },
+    "FullPatch_193.zip": {
+      "name": "FullPatch_193.zip",
+      "size": 1190846,
+      "sha256": "94291cc98a00549fce77feb309a855e27f98ab01e450700ecabc67a05a3f4ec7",
+      "outputs": []
+    },
+    "FullPatch_196.zip": {
+      "name": "FullPatch_196.zip",
+      "size": 27394647,
+      "sha256": "99e020410b433bd107686cebc17efea88e119e1d1094a2533221ccc63509e23c",
       "outputs": []
     },
     "FullPatch_Prologue_000.zip": {
       "name": "FullPatch_Prologue_000.zip",
       "size": 52273926,
-      "sha256": "e2dbab02157efa78ae557e06dcc24de29b7a9238db26fb14e049737ec23c07bc",
+      "sha256": "08acb574ca08a20ec372111fa80924421559ed9df43cea6820a068d8c6f75ffa",
       "outputs": [
         "MX_unitybuiltinassets_782620df81445bcce00c13fc02ac7d7b/Background.png",
         "MX_unitybuiltinassets_782620df81445bcce00c13fc02ac7d7b/Background_001.png",
@@ -30774,7 +30840,7 @@
     "FullPatch_Prologue_001.zip": {
       "name": "FullPatch_Prologue_001.zip",
       "size": 52020730,
-      "sha256": "de4124520eac8020ce6f230e5ee6f64ef5a367be18dfdee7b4e0e0dbd9a45182",
+      "sha256": "63ded196d2d1f4e09c1f787d56f0baa99b28efa9896a9b48e38de6ba1dcf4312",
       "outputs": [
         "assets/mx/spinecharacters/hasumi_spr/hasumi_spr.png",
         "assets/mx/spinecharacters/momoka_spr/momoka_spr.png",
@@ -30799,7 +30865,7 @@
     "FullPatch_Prologue_002.zip": {
       "name": "FullPatch_Prologue_002.zip",
       "size": 16849268,
-      "sha256": "a65d6424217a251df646d9b06170735cd59563f3e64ba6b975b12fa5eaf70565",
+      "sha256": "aa6bd9ca1d5b23d80be386de39b583db5715f50587a660eef5bbce5a9fe86ade",
       "outputs": [
         "uis/00_images/ImageFont_Tag_Minigame.png",
         "uis/00_images/imagefont/Attend_Complete_Mark.png",
@@ -31048,43 +31114,49 @@
     "FullPatch_Prologue_004.zip": {
       "name": "FullPatch_Prologue_004.zip",
       "size": 37580,
-      "sha256": "0475ad2e9cb92d8ee7bbf6308717ea9c6d56c3c30cf4aba372463366f745fba4",
+      "sha256": "9f9baf7c68f1ca99ad442e1462ed736abb12029b9325224f1e33530c4709d857",
       "outputs": []
     },
     "FullPatch_Prologue_005.zip": {
       "name": "FullPatch_Prologue_005.zip",
       "size": 367884,
-      "sha256": "d02edcfaaa24165a032204282331cfe590c09b873d9bf5ea2971f7236100d990",
+      "sha256": "81f1788f8963da0eda13a598189974c9b20b23538eb6acbff440de59851f487c",
+      "outputs": []
+    },
+    "FullPatch_Prologue_006.zip": {
+      "name": "FullPatch_Prologue_006.zip",
+      "size": 208744,
+      "sha256": "fa95f48ade934b23bdb0e185d718eee745e3581e5ea79fd54874de8eeb802f24",
       "outputs": []
     },
     "UpdatePatch_v10_000.zip": {
       "name": "UpdatePatch_v10_000.zip",
-      "size": 10336301,
-      "sha256": "09cd4f26e139b4019b1d49fba32ddc0b4d137d710d39bdcb2ca2be26a1a04449",
+      "size": 10043883,
+      "sha256": "542c8185bb2422de55a85c78f5af3bfae9c1c76be871479d998e262c0b8328cc",
       "outputs": []
     },
     "UpdatePatch_v11_000.zip": {
       "name": "UpdatePatch_v11_000.zip",
       "size": 120689,
-      "sha256": "e0c66c91b0d2c16c5f64fbc8c95073b01aec4c5ffaaa82a6aff09ad673d4db91",
+      "sha256": "0a7df88499ed867a268f7fdd105889ac96c2da150655d64ea21c355742a5bfe7",
       "outputs": []
     },
     "UpdatePatch_v12_000.zip": {
       "name": "UpdatePatch_v12_000.zip",
       "size": 315111,
-      "sha256": "6856876d3a8b808c2209327f0ed1536e255455e3636ccc8f719e13a4df1eca00",
+      "sha256": "b578eeae0c0e2ceacbdb1f33ddc45e57a5855a7cf7fac2d20f09da0f28f063bb",
       "outputs": []
     },
     "UpdatePatch_v13_000.zip": {
       "name": "UpdatePatch_v13_000.zip",
       "size": 13382,
-      "sha256": "dc256db58c985cc3c4c609e81eb58a2bb09038a85db609e115d21fda36602ac1",
+      "sha256": "f0ae1932fc6c3370e6d003a9e21c322e35a8286e5427f67d58574c5ca3defb63",
       "outputs": []
     },
     "UpdatePatch_v16_000.zip": {
       "name": "UpdatePatch_v16_000.zip",
       "size": 1041759,
-      "sha256": "a7dbe67f01e188dc75c2f87f9a1c4dac6ba8392d6e6d17c0ed38bb0cbba38243",
+      "sha256": "fd7638b580a43451359535a00e19b8edc762f855ad8ea8a524c999c523ef35e9",
       "outputs": [
         "assets/mx/scenes/battle/buildinghallway/Lightmap-0_comp_light_002.png",
         "assets/mx/scenes/battle/buildinghallway/Lightmap-0_comp_light_003.png",
@@ -31096,7 +31168,7 @@
     "UpdatePatch_v16_001.zip": {
       "name": "UpdatePatch_v16_001.zip",
       "size": 120222105,
-      "sha256": "fa65e98fa4e998fc77bfe23e6cc310dfef531946ac7b9ac915eda56b4dccc559",
+      "sha256": "b85daccd34baf18246d8a3a7318b5713a040872db5e2c4e40be71e0bf7f095a6",
       "outputs": [
         "uis/01_common/28_information/Information_AcademyMessanger_01_Jp_001.png",
         "uis/01_common/28_information/Information_AcademyMessanger_01_Kr_001.png",
@@ -31593,7 +31665,7 @@
     "UpdatePatch_v16_002.zip": {
       "name": "UpdatePatch_v16_002.zip",
       "size": 846041,
-      "sha256": "a496013c8baf894671aa239fc674d689581fa85698b68f44359faf291af82d32",
+      "sha256": "c28a8d6185b2898a0ac6cbb0733db662b9ba6cb40a765bdde7976fd270203b55",
       "outputs": [
         "uis/01_common/28_information/Information_Cafe_23_Jp_001.png",
         "uis/01_common/28_information/Information_Cafe_23_Kr_001.png"
@@ -31601,14 +31673,86 @@
     },
     "UpdatePatch_v17_000.zip": {
       "name": "UpdatePatch_v17_000.zip",
-      "size": 27399349,
-      "sha256": "b6061b926078e5a8d64047ba707936be61366d9ff5f1e72ff6d0bf63a1561f28",
+      "size": 4743,
+      "sha256": "5df0414862939eb51eecb8b3f0623515d1a35d7a04cb09d4cb5c981bc9e745c7",
+      "outputs": []
+    },
+    "UpdatePatch_v18_000.zip": {
+      "name": "UpdatePatch_v18_000.zip",
+      "size": 24697329,
+      "sha256": "7b906910a1c98b80efea48a65ee5d140998f481fa28882a282844c7c258252dd",
+      "outputs": [
+        "assets/mx/characters/ch0327/CH0327_Body_001.png",
+        "assets/mx/characters/ch0327/CH0327_Body_Mask_001.png",
+        "assets/mx/characters/ch0327/CH0327_Emoji_001.png",
+        "assets/mx/characters/ch0327/CH0327_EyeMouth_001.png",
+        "assets/mx/characters/ch0327/CH0327_Face_001.png",
+        "assets/mx/characters/ch0327/CH0327_Hair_001.png",
+        "assets/mx/characters/ch0327/CH0327_Hair_Mask_001.png",
+        "assets/mx/characters/ch0327/CH0327_Hair_Spec_001.png",
+        "assets/mx/characters/ch0327/CH0327_Halo_001.png",
+        "assets/mx/characters/ch0327/CH0327_Prop02_001.png",
+        "assets/mx/characters/ch0327/CH0327_Prop02_Mask_001.png",
+        "assets/mx/characters/ch0327/CH0327_Prop_001.png",
+        "assets/mx/characters/ch0327/CH0327_Prop_Mask_001.png",
+        "assets/mx/characters/ch0327/CH0327_Weapon_001.png",
+        "assets/mx/characters/ch0327/CH0327_Weapon_Mask_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_01_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02a_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_02b_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_03_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_CH0327_Img_03a_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_Color_12_001.png",
+        "assets/mx/characters/ch0327/FX_TEX_Smoke_Scroll_03k_repeat_001.png",
+        "assets/mx/scenes/skillcut/ch0327/Lightmap-0_comp_light_001.png",
+        "assets/mx/scenes/skillcut/ch0327/sb_CH0327_bg_01_001.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home_001.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home_2_001.png",
+        "assets/mx/spinelobbies/ch0327_home/CH0327_home_3_001.png",
+        "uis/01_common/01_character/Student_Portrait_CH0327_Small_001.png",
+        "uis/01_common/03_nonequipment/Item_Icon_SecretStone_CH0327_001.png",
+        "uis/01_common/08_lobbyillust/Lobbyillust_Icon_CH0327_01_001.png",
+        "uis/01_common/08_lobbyillust/Lobbyillust_Icon_CH0327_01_Small_001.png",
+        "uis/01_common/14_charactercollect/Student_Portrait_CH0327_Collection_001.png",
+        "uis/01_common/21_enemyinfo/EnemyInfo_CH0327_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Package_Equipment_CH0327_0_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0114_0_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0169_0_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0325_0_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0326_0_001.png",
+        "uis/01_common/26_shopcontent/Goods_Icon_Pakage_Pickup_CH0327_0_001.png",
+        "uis/01_common/26_shopcontent/growthpackage/CashShop_Img_GrowthPackage_CH0327_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_1_Jp_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_1_Kr_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_2_Jp_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_2_Kr_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_4_Jp_001.png",
+        "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_10851_4_Kr_001.png",
+        "uis/01_common/43_emblem/Emblem_Icon_Favor_CH0327_001.png",
+        "uis/02_tactics/01_character/Skill_Portrait_CH0327_001.png",
+        "uis/02_tactics/02_skillicon/SKILLICON_CH0327_PUBLICSKILL_001.png",
+        "uis/02_tactics/05_campaignboss/Champion_Hpbar_Portrait_CH0327_001.png",
+        "uis/03_scenario/05_mode/Mini_Chapter_19_1_001.png",
+        "uis/03_scenario/05_mode/Mini_Volume_19_001.png"
+      ]
+    },
+    "UpdatePatch_v18_Prologue_000.zip": {
+      "name": "UpdatePatch_v18_Prologue_000.zip",
+      "size": 208744,
+      "sha256": "8794885cec7ea11bc8b4e0859a39ad79b7abf122603f0c27f98e3bbfa535faf4",
+      "outputs": []
+    },
+    "UpdatePatch_v19_000.zip": {
+      "name": "UpdatePatch_v19_000.zip",
+      "size": 28361,
+      "sha256": "b7044090b64af4ce5bdefaaf7edfe5bc4613df3b85e9a6389448ca7f6edcb3e6",
       "outputs": []
     },
     "UpdatePatch_v1_000.zip": {
       "name": "UpdatePatch_v1_000.zip",
       "size": 8227364,
-      "sha256": "70aca833bc9698d4d52fbb41debf1b0d5d8ee311c3b94311c54083486444e21c",
+      "sha256": "1ddd75e7fcdf81f78a39f48c0df17657f94c0196d7c67b47910d35c74004f214",
       "outputs": [
         "assets/mx/spinelobbies/ch0339_home/CH0339_home_001.png",
         "assets/mx/spinelobbies/ch0339_home/CH0339_home_2_001.png",
@@ -31618,28 +31762,46 @@
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_865_7_Kr_001.png"
       ]
     },
+    "UpdatePatch_v21_000.zip": {
+      "name": "UpdatePatch_v21_000.zip",
+      "size": 10706,
+      "sha256": "5239c377fbb837b552b4b3e5183d3a648709787c0867c0fe19642664374e4d37",
+      "outputs": []
+    },
+    "UpdatePatch_v22_000.zip": {
+      "name": "UpdatePatch_v22_000.zip",
+      "size": 1190846,
+      "sha256": "1a45225ae9ab4acf91e2aa13e38ec66dfde1edd7a8c8817895ccb1b140b5c651",
+      "outputs": []
+    },
+    "UpdatePatch_v25_000.zip": {
+      "name": "UpdatePatch_v25_000.zip",
+      "size": 27394647,
+      "sha256": "bc07a9c423a17e35cc49cdb6aa60cdb64263d57e8e5d815a07c6680d3ccf6eb5",
+      "outputs": []
+    },
     "UpdatePatch_v2_000.zip": {
       "name": "UpdatePatch_v2_000.zip",
       "size": 807605,
-      "sha256": "dafd6f3931e89ea1c3f6a5c328ea2c1099d481ddad77b77ba7dba50ef60ae856",
+      "sha256": "68e07a058a33b13d5f4b7f1ffcbe17cf49579afd80176a1a5d982ce541210974",
       "outputs": []
     },
     "UpdatePatch_v2_Prologue_000.zip": {
       "name": "UpdatePatch_v2_Prologue_000.zip",
       "size": 37580,
-      "sha256": "00669fcda810c66ed1a47958b74c1d3b0fad2bb3083a422167fad75fd924754b",
+      "sha256": "08680053695ea5e77ec9ab491143d469cde627c7199482e30a24f0d10bbee94e",
       "outputs": []
     },
     "UpdatePatch_v3_000.zip": {
       "name": "UpdatePatch_v3_000.zip",
       "size": 12778836,
-      "sha256": "7713535e29f350bb3a7124f59e9a3016ec60dc67bd20949d10e6816206717ff2",
+      "sha256": "0aa3cdecd9ae4f123c396676c97686b5a336e471b13ecd8b90fa70e9eb30cef8",
       "outputs": []
     },
     "UpdatePatch_v4_000.zip": {
       "name": "UpdatePatch_v4_000.zip",
       "size": 3676097,
-      "sha256": "2ddcd4a11a39d2ac41e82aa31f1146891170af565f6daeb2d6fe8e775baeb15a",
+      "sha256": "9eb2cbe41fea945bc11fd9465137623acb19cadac1364c1251e7fe7101b4a87c",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_865_0_Jp_001.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_865_0_Kr_001.png",
@@ -31658,7 +31820,7 @@
     "UpdatePatch_v5_000.zip": {
       "name": "UpdatePatch_v5_000.zip",
       "size": 7150862,
-      "sha256": "bb88a3f2a43b811b97a7206784d304f9d79abb2db31e802512c685c21de03ac9",
+      "sha256": "7bdeb8c90914f75136d3bf48a2e168e2b63917f4c7064897fbeee9120906db38",
       "outputs": [
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_MiniGameDreamMaker_Arcade_900836_1_Jp_001.png",
         "uis/01_common/27_eventcontent/playguide/Event_PlayGuide_MiniGameDreamMaker_Arcade_900836_1_Kr_001.png",
@@ -31681,13 +31843,13 @@
     "UpdatePatch_v6_000.zip": {
       "name": "UpdatePatch_v6_000.zip",
       "size": 223768,
-      "sha256": "bcb8743ff429eab648697f9a59fa74bdb34555908ac6224e06ee83b73cdd1490",
+      "sha256": "b127b41477905757065608d3934d905bd9aaffcafb0bc13378da770df3e6ee3d",
       "outputs": []
     },
     "UpdatePatch_v6_002.zip": {
       "name": "UpdatePatch_v6_002.zip",
       "size": 879617,
-      "sha256": "64d9f03f3209999b47a417f1b7fa8d8da1d40d87256ac6faecc36eb119f2d5a6",
+      "sha256": "b3ab6b398a9307ab9b369bf0d4e7b19252ab86545258a7942d41d95b74e76427",
       "outputs": [
         "uis/01_common/28_information/Information_Treasure_06_Jp_001.png",
         "uis/01_common/28_information/Information_Treasure_06_Kr_001.png",
@@ -31698,15 +31860,15 @@
     "UpdatePatch_v7_000.zip": {
       "name": "UpdatePatch_v7_000.zip",
       "size": 10148919,
-      "sha256": "6edb1fc4ddc1b23c37035e720d8b9d8da38363b337117a6c81e2e751fe7c52f9",
+      "sha256": "3dc34ce7f1ff14510d8a8fd745d04a598361eac81858c67970d750a3d5cb664d",
       "outputs": [
         "assets/mx/scenes/mxcommon/grid_001.png"
       ]
     },
     "UpdatePatch_v9_000.zip": {
       "name": "UpdatePatch_v9_000.zip",
-      "size": 5494610,
-      "sha256": "edb0d076ac7714d1272edcfb93e0f8636e9fcd9697f945f8e6cbfc0418d83670",
+      "size": 2191674,
+      "sha256": "cf4240f71e8994d6165f3aa7173037960c906e289d91284810b36f71e069f76f",
       "outputs": [
         "assets/mx/spinecharacters/erika_spr/erika_spr_001.png",
         "uis/01_common/01_character/Student_Portrait_CH0315_001.png",
@@ -31764,7 +31926,7 @@
     "UpdatePatch_v9_Prologue_000.zip": {
       "name": "UpdatePatch_v9_Prologue_000.zip",
       "size": 367884,
-      "sha256": "eef8368fe176c77813dfd50c0151d2e223d874c9bc2fdcd260bdd056f9cc5b37",
+      "sha256": "d7d25b2ef3a3318d13d03381742f046315d76e2e0f373b4869dd58a92a034a39",
       "outputs": []
     }
   }

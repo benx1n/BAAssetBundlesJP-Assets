@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "runId": "gha-45869542001-1",
-  "createdUtc": "2026-11-26T18:27:17.6293089Z",
+  "runId": "gha-48294965694-1",
+  "createdUtc": "2026-12-09T12:29:48.0030310Z",
   "region": "japan",
   "platform": "android",
   "assetKind": "AssetBundles",
@@ -11,14 +11,14 @@
   },
   "source": {
     "downloadRoot": "D:/a/BAAssetBundlesJP/BAAssetBundlesJP/downloads/jp/android/cache",
-    "zipCount": 198,
-    "zipTotalBytes": 8737365696,
+    "zipCount": 207,
+    "zipTotalBytes": 8781227723,
     "bundleCount": 0,
     "bundleTotalBytes": 0,
-    "fullPatchZipCount": 179,
-    "updatePatchZipCount": 19,
+    "fullPatchZipCount": 182,
+    "updatePatchZipCount": 25,
     "firstFullPatch": 0.0,
-    "lastFullPatch": 188.0
+    "lastFullPatch": 196.0
   },
   "extraction": {
     "classes": [
@@ -27,20 +27,20 @@
     ],
     "pathMode": "classified",
     "rawFallbackMode": "never",
-    "reportPath": "_reports/gha-45869542001-1.assetbundle-extract-report.json",
+    "reportPath": "_reports/gha-48294965694-1.assetbundle-extract-report.json",
     "counts": {
-      "exported": 30394,
-      "skipped": 2205,
+      "exported": 30500,
+      "skipped": 2213,
       "failed": 4,
       "rawFallback": 0
     }
   },
   "output": {
     "root": "D:/a/_temp/BAAssetBundlesJP-Assets",
-    "resourceFileCount": 30394,
-    "resourceTotalBytes": 8309807540,
+    "resourceFileCount": 30500,
+    "resourceTotalBytes": 8342771560,
     "byExtension": {
-      ".png": 30394
+      ".png": 30500
     },
     "largeFiles": []
   },
