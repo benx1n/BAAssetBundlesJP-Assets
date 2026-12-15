@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-09T12:29:52Z",
+  "updatedUtc": "2026-12-15T14:24:49Z",
   "region": "japan",
   "platform": "android",
-  "runId": "gha-48294965694-1",
+  "runId": "gha-49560454861-1",
   "client": {
     "version": "1.75.479435",
     "sourceUrl": "https://baah.hitfun.top/apk/jp",
-    "finalUrl": "https://data.winudf.com/XAPK/Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ3OTQzNV82YjMzYmZj?_p=Y29tLllvc3RhckpQLkJsdWVBcmNoaXZl&filename=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96_1.75.479435_APKPure.xapk&full_size=270350714&is_hot=true&k=30b494d00ee63516dc96e5404149da916b1becbf&package_name=com.YostarJP.BlueArchive&source=web&token=1796819391-b08ed76202-0-ebbbe47431e78d2f70b3c46981c60ace",
+    "finalUrl": "https://data.winudf.com/XAPK/Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ3OTQzNV82YjMzYmZj?_p=Y29tLllvc3RhckpQLkJsdWVBcmNoaXZl&filename=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96_1.75.479435_APKPure.xapk&full_size=270350714&is_hot=true&k=488b6fd4042e1b86749b7842dbfe5dc96b23f0af&package_name=com.YostarJP.BlueArchive&source=web&token=1797344687-6f1099198f-0-ca552e047d0e1618b396a93330fdcd51",
     "filename": "Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ3OTQzNV82YjMzYmZj",
     "contentLength": 270350714
   },
   "catalog": {
     "serverInfoUrl": "https://yostar-serverinfo.bluearchiveyostar.com/r98_75_7ycm0m7d7q3jb3tvqk3b.json",
-    "catalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_rkyy5l219nlfi0nk90qf",
-    "catalogVersion": "r98_rkyy5l219nlfi0nk90qf",
+    "catalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9",
+    "catalogVersion": "r98_nzbtmfbfyrvgb29on4l9",
     "bundleVersion": "zomfchulg8",
     "connectionGroup": "Prod-Audit",
     "overrideConnectionGroup": "1.75"
   },
-  "assetRepoCommit": "2f55f4646d1d8deee083d75267cc6b439a9a0a3a"
+  "assetRepoCommit": "8f924ac00d658595e971b9808a5102636fe6a117"
 }
