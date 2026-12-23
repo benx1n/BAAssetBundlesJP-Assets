@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "runId": "gha-51352107309-1",
+  "createdUtc": "2026-12-23T14:56:25.7876446Z",
+  "region": "japan",
+  "platform": "android",
+  "assetKind": "AssetBundles",
+  "versioning": {
+    "strategy": "git-commit",
+    "note": "Use the containing repository commit as the asset version."
+  },
+  "source": {
+    "downloadRoot": "D:/a/BAAssetBundlesJP/BAAssetBundlesJP/downloads/jp/android/cache",
+    "zipCount": 205,
+    "zipTotalBytes": 9150810995,
+    "bundleCount": 0,
+    "bundleTotalBytes": 0,
+    "fullPatchZipCount": 186,
+    "updatePatchZipCount": 19,
+    "firstFullPatch": 464.0,
+    "lastFullPatch": 652.0
+  },
+  "extraction": {
+    "classes": [
+      "images",
+      "texts"
+    ],
+    "pathMode": "classified",
+    "rawFallbackMode": "never",
+    "reportPath": "_reports/gha-51352107309-1.assetbundle-extract-report.json",
+    "counts": {
+      "exported": 30989,
+      "skipped": 2239,
+      "failed": 4,
+      "rawFallback": 0
+    }
+  },
+  "output": {
+    "root": "D:/a/_temp/BAAssetBundlesJP-Assets",
+    "resourceFileCount": 30989,
+    "resourceTotalBytes": 8601004860,
+    "byExtension": {
+      ".png": 30989
+    },
+    "largeFiles": []
+  },
+  "tools": {
+    "baad": {
+      "path": "baad.exe",
+      "version": "baad 3.3.1"
+    },
+    "python": "python",
+    "unitypyExtractor": "scripts/extract_unity_media.py"
+  }
+}

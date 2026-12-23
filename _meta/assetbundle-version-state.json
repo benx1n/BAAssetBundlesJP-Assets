@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-15T14:24:49Z",
+  "updatedUtc": "2026-12-23T14:56:29Z",
   "region": "japan",
   "platform": "android",
-  "runId": "gha-49560454861-1",
+  "runId": "gha-51352107309-1",
   "client": {
-    "version": "1.75.479435",
+    "version": "1.76.488433",
     "sourceUrl": "https://baah.hitfun.top/apk/jp",
-    "finalUrl": "https://data.winudf.com/XAPK/Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ3OTQzNV82YjMzYmZj?_p=Y29tLllvc3RhckpQLkJsdWVBcmNoaXZl&filename=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96_1.75.479435_APKPure.xapk&full_size=270350714&is_hot=true&k=488b6fd4042e1b86749b7842dbfe5dc96b23f0af&package_name=com.YostarJP.BlueArchive&source=web&token=1797344687-6f1099198f-0-ca552e047d0e1618b396a93330fdcd51",
-    "filename": "Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ3OTQzNV82YjMzYmZj",
-    "contentLength": 270350714
+    "finalUrl": "https://data.winudf.com/XAPK/Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ4ODQzM19jZjAzZDNmYg?_p=Y29tLllvc3RhckpQLkJsdWVBcmNoaXZl&filename=%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96_1.76.488433_APKPure.xapk&full_size=270198921&is_hot=true&k=2b2b2457f5cf2b0a0784f9e006e948856b2e841c&package_name=com.YostarJP.BlueArchive&source=web&token=1798037788-c9901e7e4b-0-9a02243330d73e6a7de67ecc36e24f83",
+    "filename": "Y29tLllvc3RhckpQLkJsdWVBcmNoaXZlXzQ4ODQzM19jZjAzZDNmYg",
+    "contentLength": 270198921
   },
   "catalog": {
-    "serverInfoUrl": "https://yostar-serverinfo.bluearchiveyostar.com/r98_75_7ycm0m7d7q3jb3tvqk3b.json",
-    "catalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r98_nzbtmfbfyrvgb29on4l9",
-    "catalogVersion": "r98_nzbtmfbfyrvgb29on4l9",
+    "serverInfoUrl": "https://yostar-serverinfo.bluearchiveyostar.com/r99_76_okp0yx27l2ax06hqiz5w.json",
+    "catalogUrl": "https://prod-clientpatch.bluearchiveyostar.com/r99_avtjge578dl8bhnacer3",
+    "catalogVersion": "r99_avtjge578dl8bhnacer3",
     "bundleVersion": "zomfchulg8",
     "connectionGroup": "Prod-Audit",
-    "overrideConnectionGroup": "1.75"
+    "overrideConnectionGroup": "1.76"
   },
-  "assetRepoCommit": "8f924ac00d658595e971b9808a5102636fe6a117"
+  "assetRepoCommit": "a773457999697d9ff2832d920f507f67e3c3c53f"
 }
